@@ -31,6 +31,21 @@ class ContexualBandit:
 
 #Test the contextual bandit model selection
 if __name__=="__main__":
+    #initialize the bandit with 3 models and 2 features
+    bandit=ContextualBandit(3,2)
+
+    #Example crisis severity score and catagory
+    context=np.array([5.2,3])
+
+    #Test model selection 10 times
+    for i in range(10):
+        selected=bandit.select_model(context)
+        print("Selected model:", selected)
+
+    #Display how many times each model was selected
+    print("Model counts:", bandit.model_counts)
+
+    
 
         
 
