@@ -2,7 +2,7 @@ import numpy as np
 #Learns which model to select 
 
 
-class ContexualBandit:
+class ContextualBandit:
     def __init__(self, num_models, num_features, epsilon=0.1, learning_rate=0.01):
         self.num_models=num_models
         self.num_features=num_features
@@ -29,6 +29,18 @@ class ContexualBandit:
 
         return selected_model
 
+    #implement epsilon-greedy model selection
+#update weights using rewards
+    def update(self, context, selected_model, reward):
+        #calculate expected reward
+        expected_reward=np.dot(self.weights[selected_model], context)
+
+        #calculate the error
+        error=reward-expected_reward
+
+        #udpate the weights of the selected model
+        self.weights[selected_model]+=self.learning_rate*error*context
+
 #Test the contextual bandit model selection
 if __name__=="__main__":
     #initialize the bandit with 3 models and 2 features
@@ -45,14 +57,19 @@ if __name__=="__main__":
     #Display how many times each model was selected
     print("Model counts:", bandit.model_counts)
 
+    #Display weights before learning
+    print("Weights before update:")
+    print(bandit.weights)
+
+    #Test updating model wiht 0 with a reward of 0.75
+    bandit.update(context, 0, 0.75)
+
+    #Display weights after learning
+    print("Weights after update")
+    print(bandit.weights)
+
     
 
-        
-
-
-
-#next steps
+    #next steps
 #initialize the contextual bandit
-#implement epsilon-greedy model selection
-#update weights using rewards
 #test contexual bandit
