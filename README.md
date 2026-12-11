@@ -1,63 +1,124 @@
-**Humanitarian Crisis Prediction Using Adaptive AI**
-An AI system designed to predict humanitarian crisis severity using machine learning and a contextual bandit that learns from feedback
+# Humanitarian Crisis Prediction Using Adaptive AI
 
-**Project Overview**
+## Project Overview
 Humanitarian crises caused by armed conflict, natural disasters, and displacement can change significantly over time. Predicting changes in crisi severity may help humanitarian organizations identify worsening conditions and respond more effectively .
-5 categories: 
--Very Low
--Low
--Medium
--High
--Very High
-Instead of relying on a single prediction model, our system will use a contextual bandit to select between three machine learning models and learn from previous predictions 
+The system predicts five severity categories:
+- 1: Very Low
+- 2: Low
+- 3: Medium
+- 4: High
+- 5: Very High
 
-**Team members**
--Marim Abbas 
-Luisa Quintero
+## Team members
 
-**Data Sources**
-Index for Risk Management (INFORM) Severity Index-avaialbe through the Humanitarian Data Exchange (HDX)
-Armed Conflict Location & Event Data Project (ACLED): Confluict events and related data
-World Bank Open Data: Socioeconomic indicators (GDP per capita, Poverty rate, refugee pop, etc.)
+- Marim Abbas 
+- Luisa Quintero
 
-**Machine Learning Models**
+## Data Sources
+
+### INFORM Severity Index
+
+Provides monthly humanitarian crisis severity scores, severity categories, and country information
+Source: https://drmkc.jrc.ec.europa.eu/inform-index/INFORM-Severity/Results-and-data
+ 
+ ### World Bank Open Data
+ 
+ Provides additional socioeconomic indicators: 
+
+ -GDP per capita (2024)
+ -Unemployment rate (2024)
+
+ Source: https://data.worldbank.org/
+
+ The indicators are retreived through the World Bank API and merged with INFORM data using country codes
+
+## Machine Learning Models
+
 1. Decision Tree
 2. Random Forest
 3. Multilayer Preceptron (MLP)
 
-**Contextual Bandit**
-a contextual bandit using an epsilon-greedy strategy will select which prediction model to use based on the available humanitarian crisis indicators. Then, the system will compare the prediction with the observed outcome and assign a reward. The bandit will use this feedback to update its model-selection strategy.
+## Contextual Bandit
 
-**Reward System**
-assigns higher rewards to predictions that are closer to the actual severity level
-Exact-1
-One level off-0.75
-Two levels off-0.5
-Three levels off-0.25
-Four levels off-0
+Rather than relying on a single model, the contextual bandit uses an epsilon-greedy strategy to select between the three models and learns from prediction feedback
 
-**Model Retraining**
-We will compare the bandit's perforrmance with and without retraining the three models while also comparing it against nonadaptive approaches under the same conditions 
+-Exploration rate: 0.1
+-Learning rate: 0.01
 
-**Evaluation**
-We will evaluate the system using:
--Prediction accuracy
--Macro F1-score
--Average reward 
--Learning curves 
+## Reward System
+Rewards are based on how close the predicted severity is to the actual severity
 
-We will also compare the contextual bandit against
-1. Best individual model: always using the best-performing model selected using validation data
-2. Ensemble voting: All three models predict, and the majority prediction wins 
+| Prediction Error | Reward |
+| --- | --- |
+| Exact prediction | 1.00 |
+| One level off | 0.75 |
+| Two levels off | 0.50 | 
+| Three levels off | 0.25 |
+| Four levels off | 0.00 | 
 
-To prevent future information from influencing earlier predictions, we will use chronologically ordered data 
+## Evaluation
 
--Python
--Scikit-learn
--Pandas
--NumPy
+The system is evaluated using: 
+- Prediction accuracy
+- Macro F1-Score
+- Average reward 
 
-Current Planned Steps:
--Collecting and preprocessing the dataset
--training the three prediction models
--implementing the contextual bandit and reward system 
+### Experimental Comparisons 
+
+We compare five approaches: 
+- Persistence baseline
+- Best individual model
+- Majority voting
+- Adaptive model without retraining
+- Adaptive model with retraining 
+
+We also evaluate performance across multiple months and separately examine crises that changed severity categories
+
+## Installation
+
+Clone Github repository: 
+
+```bash
+git clone https://github.com/luisaqpx/humanitarian-crisis-prediction.git
+cd humanitarian-crisis-prediction 
+```
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+## Dataset Preparation
+
+The processed datasets are provided in the data/processed/ directory
+
+## Running the Project
+
+Run the baseline experiment: 
+
+```bash
+python src/train_baseline.py
+```
+
+Run the adaptive evaluation: 
+
+```bash
+python src/adaptive_evaluation.py
+```
+
+Run the multi-month evaluation: 
+
+```bash
+python src/multi_month_evaluation.py
+```
+
+## Results and Visualizations 
+
+Results and plots are saved in the results/directory
+Multi-month evaluation results are saved in results/multi_month/ and include:
+
+-adaptive_results.csv
+-monthly_results.csv
+-model_comparison.png
+-model_selection.png
+-learning_curve.png
