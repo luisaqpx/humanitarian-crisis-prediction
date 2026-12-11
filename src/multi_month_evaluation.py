@@ -20,6 +20,17 @@ np.random.seed(42)
 #load prediction dataset
 df=pd.read_csv("data/processed/prediction_dataset.csv", parse_dates=["month", "target_month"])
 
+#Load World Bank Indicators
+world_bank=pd.read_csv("data/processed/world_bank_indicators.csv")
+
+#Merge economic indicators with crisis data
+df.df.merge(world_bank, on="iso3", how="left", validate="many_to_one")
+
+#Handle missing World Bank values using training data
+for column in ["gdp_per_capita", "unemployment_rate"]:
+    median=df.loc[df["target_month"]<"2026-05-01", column].median()
+    df[column]=df[column].fillna(median)
+
 #Sort crisis obersvations chronologically
 df=df.sort_values(["crisis_id", "month"]).reset_index(drop=True)
 
@@ -44,7 +55,7 @@ df["severity_change"]=df["severity_change"].fillna(0)
 
 
 #Define input features and target
-features=["severity_score", "severity_category", "previous_score", "severity_change", "history_available"] 
+features=["severity_score", "severity_category", "previous_score", "severity_change", "history_available", "gdp_per_capita", "unemployment_rate"] 
 target="target_severity"
 
 #Chronological data split
