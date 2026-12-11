@@ -24,7 +24,7 @@ df=pd.read_csv("data/processed/prediction_dataset.csv", parse_dates=["month", "t
 world_bank=pd.read_csv("data/processed/world_bank_indicators.csv")
 
 #Merge economic indicators with crisis data
-df.df.merge(world_bank, on="iso3", how="left", validate="many_to_one")
+df = df.merge(world_bank, on="iso3", how="left", validate="many_to_one")
 
 #Handle missing World Bank values using training data
 for column in ["gdp_per_capita", "unemployment_rate"]:
@@ -65,6 +65,9 @@ test=df[df["target_month"]> "2026-05-01"]
 
 #Identify the months used for testing
 test_months=sorted(test["target_month"].unique())
+print("Training samples:", len(train))
+print("Validation samples:", len(validation))
+print("Testing samples:", len(test))
 
 #Prepare features and labels
 X_train=train[features]

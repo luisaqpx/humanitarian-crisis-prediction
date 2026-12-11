@@ -1,0 +1,6 @@
+Model,Accuracy,Macro F1,Average Reward
+Persistence,0.97,0.9756072207291719,0.9925
+Best Fixed Model,0.97,0.9756072207291719,0.9925
+Majority Voting,0.97,0.9756072207291719,0.9925
+Adaptive Model,0.97,0.9756072207291719,0.9925
+Adaptive with Retraining,0.97,0.9756072207291719,0.9925
