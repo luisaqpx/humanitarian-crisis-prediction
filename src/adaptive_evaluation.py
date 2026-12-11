@@ -239,7 +239,7 @@ adaptive_retrained_predictions=[]
 for i in range(len(X_test)):
     selected_model=test_selected_models[i]
 
-    prediction_retrained_predictions[selected_model][i]
+    prediction=retrained_predictions[selected_model][i]
 
     adaptive_retrained_predictions.append(prediction)
 
