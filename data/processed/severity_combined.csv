@@ -1,0 +1,814 @@
+crisis,crisis_id,country,iso3,drivers,severity_score,severity_category,month
+Complex crisis in Afghanistan,AFG001,Afghanistan,AFG,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Earthquake",9.1,5.0,2026-02-01
+Complex crisis in Afghanistan,AFG001,Afghanistan,AFG,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Earthquake",9.1,5.0,2026-03-01
+Complex crisis in Afghanistan,AFG001,Afghanistan,AFG,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Earthquake",9.0,5.0,2026-04-01
+Complex crisis in Afghanistan,AFG001,Afghanistan,AFG,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Earthquake",9.1,5.0,2026-05-01
+Complex crisis in Afghanistan,AFG001,Afghanistan,AFG,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Earthquake",9.2,5.0,2026-06-01
+Complex crisis in Afghanistan,AFG001,Afghanistan,AFG,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Earthquake",9.2,5.0,2026-07-01
+Complex crisis in Afghanistan,AFG001,Afghanistan,AFG,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Earthquake",9.2,5.0,2026-09-01
+Complex crisis in Afghanistan,AFG001,Afghanistan,AFG,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Earthquake",9.2,5.0,2026-10-01
+Drought in South-West Angola,AGO002,Angola,AGO,Drought/drier conditions,6.6,4.0,2026-02-01
+Drought in South-West Angola,AGO002,Angola,AGO,Drought/drier conditions,6.6,4.0,2026-03-01
+Drought in South-West Angola,AGO002,Angola,AGO,Drought/drier conditions,6.6,4.0,2026-04-01
+Drought in South-West Angola,AGO002,Angola,AGO,Drought/drier conditions,6.6,4.0,2026-05-01
+Climatic shocks in Burundi,BDI001,Burundi,BDI,"Floods,Political/economic crisis,Drought/drier conditions",6.9,4.0,2026-02-01
+Climatic shocks in Burundi,BDI001,Burundi,BDI,"Floods,Political/economic crisis,Drought/drier conditions",6.9,4.0,2026-03-01
+Climatic shocks in Burundi,BDI001,Burundi,BDI,"Floods,Political/economic crisis,Drought/drier conditions",7.0,4.0,2026-04-01
+Displacement from Eastern DRC,BDI004,Burundi,BDI,International Displacement,5.1,3.0,2026-02-01
+Displacement from Eastern DRC,BDI004,Burundi,BDI,International Displacement,5.1,3.0,2026-03-01
+Displacement from Eastern DRC,BDI004,Burundi,BDI,International Displacement,4.7,3.0,2026-04-01
+Displacement from Eastern DRC,BDI004,Burundi,BDI,International Displacement,4.8,3.0,2026-05-01
+Displacement from Eastern DRC,BDI004,Burundi,BDI,International Displacement,4.9,3.0,2026-06-01
+Displacement from Eastern DRC,BDI004,Burundi,BDI,International Displacement,5.2,3.0,2026-07-01
+Displacement from Eastern DRC,BDI004,Burundi,BDI,International Displacement,5.1,3.0,2026-09-01
+Displacement from Eastern DRC,BDI004,Burundi,BDI,International Displacement,5.2,3.0,2026-10-01
+Conflict in northern region of Benin,BEN002,Benin,BEN,Conflict/ Violence,4.4,3.0,2026-02-01
+Conflict in northern region of Benin,BEN002,Benin,BEN,Conflict/ Violence,4.3,3.0,2026-03-01
+Conflict in northern region of Benin,BEN002,Benin,BEN,Conflict/ Violence,4.5,3.0,2026-04-01
+Conflict in northern region of Benin,BEN002,Benin,BEN,Conflict/ Violence,4.5,3.0,2026-05-01
+Conflict in northern region of Benin,BEN002,Benin,BEN,Conflict/ Violence,4.6,3.0,2026-06-01
+Conflict in northern region of Benin,BEN002,Benin,BEN,Conflict/ Violence,4.7,3.0,2026-07-01
+Conflict in northern region of Benin,BEN002,Benin,BEN,Conflict/ Violence,4.7,3.0,2026-09-01
+Conflict in northern region of Benin,BEN002,Benin,BEN,Conflict/ Violence,4.6,3.0,2026-10-01
+Conflict and Climatic Shocks in Burkina Faso,BFA002,Burkina Faso,BFA,"Conflict/ Violence,Drought/drier conditions,Floods",8.0,4.0,2026-02-01
+Conflict and Climatic Shocks in Burkina Faso,BFA002,Burkina Faso,BFA,"Conflict/ Violence,Drought/drier conditions,Floods",8.4,5.0,2026-03-01
+Conflict and Climatic Shocks in Burkina Faso,BFA002,Burkina Faso,BFA,"Conflict/ Violence,Drought/drier conditions,Floods",8.4,5.0,2026-04-01
+Conflict and Climatic Shocks in Burkina Faso,BFA002,Burkina Faso,BFA,"Conflict/ Violence,Drought/drier conditions,Floods",8.4,5.0,2026-05-01
+Conflict and Climatic Shocks in Burkina Faso,BFA002,Burkina Faso,BFA,"Conflict/ Violence,Drought/drier conditions,Floods",8.3,5.0,2026-06-01
+Conflict and Climatic Shocks in Burkina Faso,BFA002,Burkina Faso,BFA,"Conflict/ Violence,Drought/drier conditions,Floods",8.4,5.0,2026-07-01
+Conflict and Climatic Shocks in Burkina Faso,BFA002,Burkina Faso,BFA,"Conflict/ Violence,Drought/drier conditions,Floods",8.4,5.0,2026-09-01
+Conflict and Climatic Shocks in Burkina Faso,BFA002,Burkina Faso,BFA,"Conflict/ Violence,Drought/drier conditions,Floods",8.3,5.0,2026-10-01
+Displacement of Rohingyas to Bangladesh,BGD002,Bangladesh,BGD,International Displacement,6.3,4.0,2026-02-01
+Displacement of Rohingyas to Bangladesh,BGD002,Bangladesh,BGD,International Displacement,6.3,4.0,2026-03-01
+Displacement of Rohingyas to Bangladesh,BGD002,Bangladesh,BGD,International Displacement,6.3,4.0,2026-04-01
+Displacement of Rohingyas to Bangladesh,BGD002,Bangladesh,BGD,International Displacement,6.3,4.0,2026-05-01
+Displacement of Rohingyas to Bangladesh,BGD002,Bangladesh,BGD,International Displacement,6.4,4.0,2026-06-01
+Displacement of Rohingyas to Bangladesh,BGD002,Bangladesh,BGD,International Displacement,5.9,3.0,2026-07-01
+Displacement of Rohingyas to Bangladesh,BGD002,Bangladesh,BGD,International Displacement,5.9,3.0,2026-09-01
+Displacement of Rohingyas to Bangladesh,BGD002,Bangladesh,BGD,International Displacement,6.4,4.0,2026-10-01
+Climatic shocks and political/economic crisis in Bangladesh,BGD012,Bangladesh,BGD,"Cyclone,Floods,Political/economic crisis",6.5,4.0,2026-02-01
+Climatic shocks and political/economic crisis in Bangladesh,BGD012,Bangladesh,BGD,"Cyclone,Floods,Political/economic crisis",6.5,4.0,2026-03-01
+Climatic shocks and political/economic crisis in Bangladesh,BGD012,Bangladesh,BGD,"Cyclone,Floods,Political/economic crisis",6.5,4.0,2026-04-01
+Climatic shocks and political/economic crisis in Bangladesh,BGD012,Bangladesh,BGD,"Cyclone,Floods,Political/economic crisis",6.5,4.0,2026-05-01
+Climatic shocks and political/economic crisis in Bangladesh,BGD012,Bangladesh,BGD,"Cyclone,Floods,Political/economic crisis",6.6,4.0,2026-06-01
+Climatic shocks and political/economic crisis in Bangladesh,BGD012,Bangladesh,BGD,"Cyclone,Floods,Political/economic crisis",6.6,4.0,2026-07-01
+Climatic shocks and political/economic crisis in Bangladesh,BGD012,Bangladesh,BGD,"Cyclone,Floods,Political/economic crisis",6.6,4.0,2026-09-01
+Climatic shocks and political/economic crisis in Bangladesh,BGD012,Bangladesh,BGD,"Cyclone,Floods,Political/economic crisis",6.7,4.0,2026-10-01
+Displacement from Ukraine to Belarus,BLR002,Belarus,BLR,International Displacement,3.4,2.0,2026-02-01
+Displacement from Venezuela to Brazil,BRA002,Brazil,BRA,International Displacement,5.1,3.0,2026-02-01
+Displacement from Venezuela to Brazil,BRA002,Brazil,BRA,International Displacement,5.1,3.0,2026-03-01
+Displacement from Venezuela to Brazil,BRA002,Brazil,BRA,International Displacement,5.1,3.0,2026-04-01
+Displacement from Venezuela to Brazil,BRA002,Brazil,BRA,International Displacement,5.3,3.0,2026-05-01
+Displacement from Venezuela to Brazil,BRA002,Brazil,BRA,International Displacement,5.3,3.0,2026-06-01
+Displacement from Venezuela to Brazil,BRA002,Brazil,BRA,International Displacement,5.2,3.0,2026-07-01
+Displacement from Venezuela to Brazil,BRA002,Brazil,BRA,International Displacement,5.2,3.0,2026-09-01
+Displacement from Venezuela to Brazil,BRA002,Brazil,BRA,International Displacement,5.2,3.0,2026-10-01
+Conflict and Climatic Shocks in CAR,CAF001,CAR,CAF,"Conflict/ Violence,Floods",7.9,4.0,2026-02-01
+Conflict and Climatic Shocks in CAR,CAF001,CAR,CAF,"Conflict/ Violence,Floods",7.9,4.0,2026-03-01
+Conflict and Climatic Shocks in CAR,CAF001,CAR,CAF,"Conflict/ Violence,Floods",7.9,4.0,2026-04-01
+Conflict and Climatic Shocks in CAR,CAF001,CAR,CAF,"Conflict/ Violence,Floods",8.0,4.0,2026-05-01
+Conflict and Climatic Shocks in CAR,CAF001,CAR,CAF,"Conflict/ Violence,Floods",8.1,5.0,2026-06-01
+Conflict and Climatic Shocks in CAR,CAF001,Central African Republic,CAF,"Conflict/ Violence,Floods",8.0,4.0,2026-07-01
+Conflict and Climatic Shocks in CAR,CAF001,Central African Republic,CAF,"Conflict/ Violence,Floods",8.0,4.0,2026-09-01
+Conflict and Climatic Shocks in CAR,CAF001,Central African Republic,CAF,"Conflict/ Violence,Floods",8.0,4.0,2026-10-01
+Displacement from Venezuela to Chile,CHL002,Chile,CHL,International Displacement,5.0,3.0,2026-02-01
+Displacement from Venezuela to Chile,CHL002,Chile,CHL,International Displacement,5.1,3.0,2026-03-01
+Displacement from Venezuela to Chile,CHL002,Chile,CHL,International Displacement,5.0,3.0,2026-04-01
+Displacement from Venezuela to Chile,CHL002,Chile,CHL,International Displacement,5.0,3.0,2026-05-01
+Displacement from Venezuela to Chile,CHL002,Chile,CHL,International Displacement,5.0,3.0,2026-06-01
+Displacement from Venezuela to Chile,CHL002,Chile,CHL,International Displacement,5.0,3.0,2026-07-01
+Displacement from Venezuela to Chile,CHL002,Chile,CHL,International Displacement,5.0,3.0,2026-09-01
+Displacement from Venezuela to Chile,CHL002,Chile,CHL,International Displacement,5.0,3.0,2026-10-01
+Displacement from Burkina Faso to northern Côte d’Ivoire,CIV002,Côte d'Ivoire,CIV,International Displacement,4.3,3.0,2026-02-01
+Displacement from Burkina Faso to northern Côte d’Ivoire,CIV002,Côte d'Ivoire,CIV,International Displacement,4.3,3.0,2026-03-01
+Displacement from Burkina Faso to northern Côte d’Ivoire,CIV002,Côte d'Ivoire,CIV,International Displacement,4.3,3.0,2026-04-01
+Displacement from Burkina Faso to northern Côte d’Ivoire,CIV002,Côte d'Ivoire,CIV,International Displacement,4.3,3.0,2026-05-01
+Displacement from Burkina Faso to northern Côte d’Ivoire,CIV002,Côte d'Ivoire,CIV,International Displacement,4.3,3.0,2026-06-01
+Displacement from Burkina Faso to northern Côte d’Ivoire,CIV002,Ivory Coast,CIV,International Displacement,4.4,3.0,2026-07-01
+Displacement from Burkina Faso to northern Côte d’Ivoire,CIV002,Ivory Coast,CIV,International Displacement,4.5,3.0,2026-09-01
+Displacement from Burkina Faso to northern Côte d’Ivoire,CIV002,Ivory Coast,CIV,International Displacement,4.5,3.0,2026-10-01
+Conflict in Far North region of Cameroon,CMR002,Cameroon,CMR,Conflict/ Violence,7.1,4.0,2026-02-01
+Conflict in Far North region of Cameroon,CMR002,Cameroon,CMR,Conflict/ Violence,7.2,4.0,2026-03-01
+Anglophone Crisis in Cameroon,CMR003,Cameroon,CMR,Conflict/ Violence,7.4,4.0,2026-02-01
+Anglophone Crisis in Cameroon,CMR003,Cameroon,CMR,Conflict/ Violence,7.4,4.0,2026-03-01
+Displacement from CAR to Cameroon,CMR004,Cameroon,CMR,International Displacement,5.2,3.0,2026-02-01
+Displacement from CAR to Cameroon,CMR004,Cameroon,CMR,International Displacement,5.2,3.0,2026-03-01
+Complex crisis in Cameroon,CMR005,Cameroon,CMR,"International Displacement,Conflict/ Violence,Floods",7.5,4.0,2026-04-01
+Complex crisis in Cameroon,CMR005,Cameroon,CMR,"International Displacement,Conflict/ Violence,Floods",7.6,4.0,2026-05-01
+Complex crisis in Cameroon,CMR005,Cameroon,CMR,"International Displacement,Conflict/ Violence,Floods",8.2,5.0,2026-06-01
+Complex crisis in Cameroon,CMR005,Cameroon,CMR,"International Displacement,Conflict/ Violence,Floods",8.2,5.0,2026-07-01
+Complex crisis in Cameroon,CMR005,Cameroon,CMR,"International Displacement,Conflict/ Violence,Floods",8.2,5.0,2026-09-01
+Complex crisis in Cameroon,CMR005,Cameroon,CMR,"International Displacement,Conflict/ Violence,Floods",8.2,5.0,2026-10-01
+Complex crisis in DRC,COD001,DRC,COD,"Conflict/ Violence,Floods,Political/economic crisis",9.0,5.0,2026-02-01
+Complex crisis in DRC,COD001,DRC,COD,"Conflict/ Violence,Floods,Political/economic crisis",8.9,5.0,2026-03-01
+Complex crisis in DRC,COD001,DRC,COD,"Conflict/ Violence,Floods",9.0,5.0,2026-04-01
+Complex crisis in DRC,COD001,DRC,COD,"Conflict/ Violence,Floods",9.1,5.0,2026-05-01
+Complex crisis in DRC,COD001,DRC,COD,"Conflict/ Violence,Floods",9.2,5.0,2026-06-01
+Complex crisis in DRC,COD001,Democratic Republic of the Congo,COD,"Conflict/ Violence,Floods",9.2,5.0,2026-07-01
+Complex crisis in DRC,COD001,Democratic Republic of the Congo,COD,"Conflict/ Violence,Floods",9.2,5.0,2026-09-01
+Complex crisis in DRC,COD001,Democratic Republic of the Congo,COD,"Conflict/ Violence,Floods",9.2,5.0,2026-10-01
+Conflict and Climatic Shocks in Colombia,COL001,Colombia,COL,"Conflict/ Violence,Drought/drier conditions,Floods",8.3,5.0,2026-02-01
+Conflict and Climatic Shocks in Colombia,COL001,Colombia,COL,"Conflict/ Violence,Drought/drier conditions,Floods",8.3,5.0,2026-03-01
+Conflict and Climatic Shocks in Colombia,COL001,Colombia,COL,"Conflict/ Violence,Drought/drier conditions,Floods",8.2,5.0,2026-04-01
+Conflict and Climatic Shocks in Colombia,COL001,Colombia,COL,"Conflict/ Violence,Drought/drier conditions,Floods",8.3,5.0,2026-05-01
+Conflict and Climatic Shocks in Colombia,COL001,Colombia,COL,"Conflict/ Violence,Drought/drier conditions,Floods",8.4,5.0,2026-06-01
+Conflict and Climatic Shocks in Colombia,COL001,Colombia,COL,"Conflict/ Violence,Drought/drier conditions,Floods",8.4,5.0,2026-07-01
+Conflict and Climatic Shocks in Colombia,COL001,Colombia,COL,"Conflict/ Violence,Drought/drier conditions,Floods",8.4,5.0,2026-09-01
+Conflict and Climatic Shocks in Colombia,COL001,Colombia,COL,"Conflict/ Violence,Drought/drier conditions,Floods",8.4,5.0,2026-10-01
+Displacement from Venezuela to Colombia,COL002,Colombia,COL,International Displacement,6.4,4.0,2026-02-01
+Displacement from Venezuela to Colombia,COL002,Colombia,COL,International Displacement,6.7,4.0,2026-03-01
+Displacement from Venezuela to Colombia,COL002,Colombia,COL,International Displacement,6.6,4.0,2026-04-01
+Displacement from Venezuela to Colombia,COL002,Colombia,COL,International Displacement,6.7,4.0,2026-05-01
+Displacement from Venezuela to Colombia,COL002,Colombia,COL,International Displacement,6.9,4.0,2026-06-01
+Displacement from Venezuela to Colombia,COL002,Colombia,COL,International Displacement,6.9,4.0,2026-07-01
+Displacement from Venezuela to Colombia,COL002,Colombia,COL,International Displacement,6.9,4.0,2026-09-01
+Displacement from Venezuela to Colombia,COL002,Colombia,COL,International Displacement,6.9,4.0,2026-10-01
+2026 Earthquake,COL005,Colombia,COL,Earthquake,4.5,3.0,2026-09-01
+2026 Earthquake in Colombia,COL005,Colombia,COL,Earthquake,5.1,3.0,2026-10-01
+Displacement from Nicaragua to Costa Rica,CRI002,Costa Rica,CRI,International Displacement,4.0,2.0,2026-02-01
+Displacement from Nicaragua to Costa Rica,CRI002,Costa Rica,CRI,International Displacement,4.0,2.0,2026-03-01
+Displacement from Nicaragua to Costa Rica,CRI002,Costa Rica,CRI,International Displacement,4.0,2.0,2026-04-01
+Displacement from Nicaragua to Costa Rica,CRI002,Costa Rica,CRI,International Displacement,3.9,2.0,2026-05-01
+Displacement from Nicaragua to Costa Rica,CRI002,Costa Rica,CRI,International Displacement,4.0,2.0,2026-06-01
+Displacement from Nicaragua to Costa Rica,CRI002,Costa Rica,CRI,International Displacement,4.0,2.0,2026-07-01
+Displacement from Nicaragua to Costa Rica,CRI002,Costa Rica,CRI,International Displacement,4.0,2.0,2026-09-01
+Displacement from Nicaragua to Costa Rica,CRI002,Costa Rica,CRI,International Displacement,4.0,2.0,2026-10-01
+Displacement from Venezuela to Costa Rica,CRI003,Costa Rica,CRI,International Displacement,3.5,2.0,2026-02-01
+Displacement from Venezuela to Costa Rica,CRI003,Costa Rica,CRI,International Displacement,3.5,2.0,2026-03-01
+Displacement from Venezuela to Costa Rica,CRI003,Costa Rica,CRI,International Displacement,3.2,2.0,2026-04-01
+Displacement from Venezuela to Costa Rica,CRI003,Costa Rica,CRI,International Displacement,3.2,2.0,2026-05-01
+Displacement from Venezuela to Costa Rica,CRI003,Costa Rica,CRI,International Displacement,3.1,2.0,2026-06-01
+Displacement from Venezuela to Costa Rica,CRI003,Costa Rica,CRI,International Displacement,3.1,2.0,2026-07-01
+Displacement from Venezuela to Costa Rica,CRI003,Costa Rica,CRI,International Displacement,3.1,2.0,2026-09-01
+Displacement from Venezuela to Costa Rica,CRI003,Costa Rica,CRI,International Displacement,3.1,2.0,2026-10-01
+Hurricane Melissa in Cuba,CUB002,Cuba,CUB,"Cyclone,Floods",6.1,4.0,2026-02-01
+Hurricane Melissa in Cuba,CUB002,Cuba,CUB,"Cyclone,Floods",6.1,4.0,2026-03-01
+Political and Economic Crisis in Cuba,CUB003,Cuba,CUB,Political/economic crisis,6.4,4.0,2026-02-01
+Political and Economic Crisis in Cuba,CUB003,Cuba,CUB,Political/economic crisis,6.5,4.0,2026-03-01
+Complex Crisis in Cuba,CUB004,Cuba,CUB,"Cyclone,Political/economic crisis",6.6,4.0,2026-04-01
+Complex Crisis in Cuba,CUB004,Cuba,CUB,"Cyclone,Political/economic crisis",6.7,4.0,2026-05-01
+Complex Crisis in Cuba,CUB004,Cuba,CUB,"Cyclone,Political/economic crisis",6.9,4.0,2026-06-01
+Complex Crisis in Cuba,CUB004,Cuba,CUB,"Cyclone,Political/economic crisis",6.9,4.0,2026-07-01
+Complex Crisis in Cuba,CUB004,Cuba,CUB,"Cyclone,Political/economic crisis",6.9,4.0,2026-09-01
+Complex Crisis in Cuba,CUB004,Cuba,CUB,"Cyclone,Political/economic crisis",6.9,4.0,2026-10-01
+International Displacement to Djibouti,DJI002,Djibouti,DJI,International Displacement,3.6,2.0,2026-02-01
+International Displacement to Djibouti,DJI002,Djibouti,DJI,International Displacement,4.5,3.0,2026-03-01
+International Displacement to Djibouti,DJI002,Djibouti,DJI,International Displacement,4.6,3.0,2026-04-01
+International Displacement to Djibouti,DJI002,Djibouti,DJI,International Displacement,4.6,3.0,2026-05-01
+International Displacement to Djibouti,DJI002,Djibouti,DJI,International Displacement,5.0,3.0,2026-06-01
+International Displacement to Djibouti,DJI002,Djibouti,DJI,International Displacement,5.0,3.0,2026-07-01
+International Displacement to Djibouti,DJI002,Djibouti,DJI,International Displacement,5.0,3.0,2026-09-01
+International Displacement to Djibouti,DJI002,Djibouti,DJI,International Displacement,5.1,3.0,2026-10-01
+Drought in Djibouti,DJI003,Djibouti,DJI,Drought/drier conditions,5.6,3.0,2026-02-01
+Drought in Djibouti,DJI003,Djibouti,DJI,Drought/drier conditions,5.4,3.0,2026-03-01
+Drought in Djibouti,DJI003,Djibouti,DJI,Drought/drier conditions,5.4,3.0,2026-04-01
+Drought in Djibouti,DJI003,Djibouti,DJI,Drought/drier conditions,5.4,3.0,2026-05-01
+Drought in Djibouti,DJI003,Djibouti,DJI,Drought/drier conditions,5.4,3.0,2026-06-01
+Drought in Djibouti,DJI003,Djibouti,DJI,Drought/drier conditions,5.2,3.0,2026-07-01
+Drought in Djibouti,DJI003,Djibouti,DJI,Drought/drier conditions,5.2,3.0,2026-09-01
+Drought in Djibouti,DJI003,Djibouti,DJI,Drought/drier conditions,5.2,3.0,2026-10-01
+Displacement from Venezuela to Dominican Republic,DOM002,Dominican Republic,DOM,International Displacement,4.1,3.0,2026-02-01
+Displacement from Venezuela to Dominican Republic,DOM002,Dominican Republic,DOM,International Displacement,4.1,3.0,2026-03-01
+Displacement from Venezuela to Dominican Republic,DOM002,Dominican Republic,DOM,International Displacement,4.1,3.0,2026-04-01
+Displacement from Venezuela to Dominican Republic,DOM002,Dominican Republic,DOM,International Displacement,4.1,3.0,2026-05-01
+Displacement from Venezuela to Dominican Republic,DOM002,Dominican Republic,DOM,International Displacement,4.2,3.0,2026-06-01
+Displacement from Venezuela to Dominican Republic,DOM002,Dominican Republic,DOM,International Displacement,4.2,3.0,2026-07-01
+Displacement from Venezuela to Dominican Republic,DOM002,Dominican Republic,DOM,International Displacement,4.2,3.0,2026-09-01
+Displacement from Venezuela to Dominican Republic,DOM002,Dominican Republic,DOM,International Displacement,4.2,3.0,2026-10-01
+International displacement to Algeria,DZA002,Algeria,DZA,International Displacement,5.3,3.0,2026-02-01
+International displacement to Algeria,DZA002,Algeria,DZA,International Displacement,5.3,3.0,2026-03-01
+International displacement to Algeria,DZA002,Algeria,DZA,International Displacement,5.3,3.0,2026-04-01
+International displacement to Algeria,DZA002,Algeria,DZA,International Displacement,5.3,3.0,2026-05-01
+International displacement to Algeria,DZA002,Algeria,DZA,International Displacement,5.4,3.0,2026-06-01
+International displacement to Algeria,DZA002,Algeria,DZA,International Displacement,5.4,3.0,2026-07-01
+International displacement to Algeria,DZA002,Algeria,DZA,International Displacement,5.3,3.0,2026-09-01
+International displacement to Algeria,DZA002,Algeria,DZA,International Displacement,5.3,3.0,2026-10-01
+Displacement of Sahrawi refugees to Tindouf,DZA003,Algeria,DZA,International Displacement,5.2,3.0,2026-02-01
+Displacement of Sahrawi refugees to Tindouf,DZA003,Algeria,DZA,International Displacement,5.2,3.0,2026-03-01
+Displacement of Sahrawi refugees to Tindouf,DZA003,Algeria,DZA,International Displacement,5.3,3.0,2026-04-01
+Displacement of Sahrawi refugees to Tindouf,DZA003,Algeria,DZA,International Displacement,5.3,3.0,2026-05-01
+Displacement of Sahrawi refugees to Tindouf,DZA003,Algeria,DZA,International Displacement,5.3,3.0,2026-06-01
+Displacement of Sahrawi refugees to Tindouf,DZA003,Algeria,DZA,International Displacement,5.3,3.0,2026-07-01
+Displacement of Sahrawi refugees to Tindouf,DZA003,Algeria,DZA,International Displacement,5.4,3.0,2026-09-01
+Displacement of Sahrawi refugees to Tindouf,DZA003,Algeria,DZA,International Displacement,5.3,3.0,2026-10-01
+Displacement from Venezuela to Ecuador,ECU002,Ecuador,ECU,International Displacement,5.5,3.0,2026-02-01
+Displacement from Venezuela to Ecuador,ECU002,Ecuador,ECU,International Displacement,5.5,3.0,2026-03-01
+Displacement from Venezuela to Ecuador,ECU002,Ecuador,ECU,International Displacement,5.5,3.0,2026-04-01
+Displacement from Venezuela to Ecuador,ECU002,Ecuador,ECU,International Displacement,5.6,3.0,2026-05-01
+Displacement from Venezuela to Ecuador,ECU002,Ecuador,ECU,International Displacement,5.4,3.0,2026-06-01
+Displacement from Venezuela to Ecuador,ECU002,Ecuador,ECU,International Displacement,5.5,3.0,2026-07-01
+Displacement from Venezuela to Ecuador,ECU002,Ecuador,ECU,International Displacement,5.5,3.0,2026-09-01
+Displacement from Venezuela to Ecuador,ECU002,Ecuador,ECU,International Displacement,5.5,3.0,2026-10-01
+Conflict and Violence in Ecuador,ECU003,Ecuador,ECU,Conflict/ Violence,6.6,4.0,2026-02-01
+Conflict and Violence in Ecuador,ECU003,Ecuador,ECU,Conflict/ Violence,6.7,4.0,2026-03-01
+Conflict and Violence in Ecuador,ECU003,Ecuador,ECU,Conflict/ Violence,6.7,4.0,2026-04-01
+Floods in Ecuador,ECU004,Ecuador,ECU,Floods,4.3,3.0,2026-02-01
+Floods in Ecuador,ECU004,Ecuador,ECU,Floods,4.4,3.0,2026-03-01
+Floods in Ecuador,ECU004,Ecuador,ECU,Floods,4.5,3.0,2026-04-01
+"Conflict, violence and Climatic Shocks in Ecuador",ECU005,Ecuador,ECU,"Conflict/ Violence,Floods,Drought/drier conditions",7.2,4.0,2026-05-01
+"Conflict, violence and Climatic Shocks in Ecuador",ECU005,Ecuador,ECU,"Conflict/ Violence,Floods,Drought/drier conditions",6.8,4.0,2026-06-01
+"Conflict, violence and Climatic Shocks in Ecuador",ECU005,Ecuador,ECU,"Conflict/ Violence,Floods,Drought/drier conditions",7.2,4.0,2026-07-01
+"Conflict, violence and Climatic Shocks in Ecuador",ECU005,Ecuador,ECU,"Conflict/ Violence,Floods,Drought/drier conditions",7.2,4.0,2026-09-01
+"Conflict, violence and Climatic Shocks in Ecuador",ECU005,Ecuador,ECU,"Conflict/ Violence,Floods,Drought/drier conditions",7.2,4.0,2026-10-01
+International displacement to Egypt,EGY004,Egypt,EGY,International Displacement,5.6,3.0,2026-02-01
+International displacement to Egypt,EGY004,Egypt,EGY,International Displacement,5.6,3.0,2026-03-01
+International displacement to Egypt,EGY004,Egypt,EGY,International Displacement,5.6,3.0,2026-04-01
+International displacement to Egypt,EGY004,Egypt,EGY,International Displacement,5.6,3.0,2026-05-01
+International displacement to Egypt,EGY004,Egypt,EGY,International Displacement,5.7,3.0,2026-06-01
+International displacement to Egypt,EGY004,Egypt,EGY,International Displacement,5.8,3.0,2026-07-01
+International displacement to Egypt,EGY004,Egypt,EGY,International Displacement,5.8,3.0,2026-09-01
+International displacement to Egypt,EGY004,Egypt,EGY,International Displacement,5.8,3.0,2026-10-01
+Complex crisis in Eritrea,ERI001,Eritrea,ERI,"International Displacement,Political/economic crisis",5.9,3.0,2026-02-01
+Complex crisis in Eritrea,ERI001,Eritrea,ERI,"International Displacement,Political/economic crisis",5.9,3.0,2026-03-01
+Complex crisis in Eritrea,ERI001,Eritrea,ERI,"International Displacement,Political/economic crisis",5.9,3.0,2026-04-01
+Complex crisis in Eritrea,ERI001,Eritrea,ERI,"International Displacement,Political/economic crisis",6.0,3.0,2026-05-01
+Complex crisis in Eritrea,ERI001,Eritrea,ERI,"International Displacement,Political/economic crisis",6.5,4.0,2026-06-01
+Complex crisis in Eritrea,ERI001,Eritrea,ERI,"International Displacement,Political/economic crisis",6.5,4.0,2026-07-01
+Complex crisis in Eritrea,ERI001,Eritrea,ERI,"International Displacement,Political/economic crisis",6.5,4.0,2026-09-01
+Complex crisis in Eritrea,ERI001,Eritrea,ERI,"International Displacement,Political/economic crisis",6.5,4.0,2026-10-01
+International displacement to Spain,ESP002,Spain,ESP,International Displacement,3.5,2.0,2026-02-01
+International displacement to Spain,ESP002,Spain,ESP,International Displacement,3.5,2.0,2026-03-01
+International displacement to Spain,ESP002,Spain,ESP,International Displacement,3.4,2.0,2026-04-01
+International displacement to Spain,ESP002,Spain,ESP,International Displacement,3.4,2.0,2026-05-01
+International displacement to Spain,ESP002,Spain,ESP,International Displacement,3.5,2.0,2026-06-01
+International displacement to Spain,ESP002,Spain,ESP,International Displacement,3.5,2.0,2026-07-01
+International displacement to Spain,ESP002,Spain,ESP,International Displacement,3.5,2.0,2026-09-01
+International displacement to Spain,ESP002,Spain,ESP,International Displacement,3.5,2.0,2026-10-01
+International Displacement to Ethiopia,ETH003,Ethiopia,ETH,International Displacement,6.4,4.0,2026-02-01
+International Displacement to Ethiopia,ETH003,Ethiopia,ETH,International Displacement,6.4,4.0,2026-03-01
+International Displacement to Ethiopia,ETH003,Ethiopia,ETH,International Displacement,6.5,4.0,2026-04-01
+International Displacement to Ethiopia,ETH003,Ethiopia,ETH,International Displacement,6.4,4.0,2026-05-01
+International Displacement to Ethiopia,ETH003,Ethiopia,ETH,International Displacement,6.8,4.0,2026-06-01
+International Displacement to Ethiopia,ETH003,Ethiopia,ETH,International Displacement,6.8,4.0,2026-07-01
+International Displacement to Ethiopia,ETH003,Ethiopia,ETH,International Displacement,6.8,4.0,2026-09-01
+International Displacement to Ethiopia,ETH003,Ethiopia,ETH,International Displacement,6.7,4.0,2026-10-01
+"Conflict, Climatic and Economic shocks in Ethiopia",ETH006,Ethiopia,ETH,"Conflict/ Violence,Floods,Drought/drier conditions,Political/economic crisis",8.3,5.0,2026-02-01
+"Conflict, Climatic and Economic shocks in Ethiopia",ETH006,Ethiopia,ETH,"Conflict/ Violence,Floods,Drought/drier conditions,Political/economic crisis",8.3,5.0,2026-03-01
+"Conflict, Climatic and Economic shocks in Ethiopia",ETH006,Ethiopia,ETH,"Conflict/ Violence,Floods,Drought/drier conditions,Political/economic crisis",8.3,5.0,2026-04-01
+"Conflict, Climatic and Economic shocks in Ethiopia",ETH006,Ethiopia,ETH,"Conflict/ Violence,Floods,Drought/drier conditions,Political/economic crisis",8.3,5.0,2026-05-01
+"Conflict, Climatic and Economic shocks in Ethiopia",ETH006,Ethiopia,ETH,"Conflict/ Violence,Floods,Drought/drier conditions,Political/economic crisis",8.3,5.0,2026-06-01
+"Conflict, Climatic and Economic shocks in Ethiopia",ETH006,Ethiopia,ETH,"Conflict/ Violence,Floods,Drought/drier conditions,Political/economic crisis",8.4,5.0,2026-07-01
+"Conflict, Climatic and Economic shocks in Ethiopia",ETH006,Ethiopia,ETH,"Conflict/ Violence,Floods,Drought/drier conditions,Political/economic crisis",8.4,5.0,2026-09-01
+"Conflict, Climatic and Economic shocks in Ethiopia",ETH006,Ethiopia,ETH,"Conflict/ Violence,Floods,Drought/drier conditions,Political/economic crisis",8.4,5.0,2026-10-01
+International Displacement to Greece,GRC002,Greece,GRC,International Displacement,4.5,3.0,2026-02-01
+International Displacement to Greece,GRC002,Greece,GRC,International Displacement,4.5,3.0,2026-03-01
+International Displacement to Greece,GRC002,Greece,GRC,International Displacement,4.2,3.0,2026-04-01
+International Displacement to Greece,GRC002,Greece,GRC,International Displacement,4.2,3.0,2026-05-01
+International Displacement to Greece,GRC002,Greece,GRC,International Displacement,4.3,3.0,2026-06-01
+International Displacement to Greece,GRC002,Greece,GRC,International Displacement,4.3,3.0,2026-07-01
+International Displacement to Greece,GRC002,Greece,GRC,International Displacement,4.3,3.0,2026-09-01
+International Displacement to Greece,GRC002,Greece,GRC,International Displacement,4.3,3.0,2026-10-01
+Climatic Shocks and Violence in Guatemala,GTM001,Guatemala,GTM,"Conflict/ Violence,Drought/drier conditions",7.0,4.0,2026-03-01
+Climatic Shocks and Violence in Guatemala,GTM001,Guatemala,GTM,"Conflict/ Violence,Drought/drier conditions",7.2,4.0,2026-04-01
+Climatic Shocks and Violence in Guatemala,GTM001,Guatemala,GTM,"Conflict/ Violence,Drought/drier conditions",7.3,4.0,2026-05-01
+Climatic Shocks and Violence in Guatemala,GTM001,Guatemala,GTM,"Conflict/ Violence,Drought/drier conditions",7.3,4.0,2026-06-01
+Climatic Shocks and Violence in Guatemala,GTM001,Guatemala,GTM,"Conflict/ Violence,Drought/drier conditions",7.3,4.0,2026-07-01
+Climatic Shocks and Violence in Guatemala,GTM001,Guatemala,GTM,"Conflict/ Violence,Drought/drier conditions",7.4,4.0,2026-09-01
+Climatic Shocks and Violence in Guatemala,GTM001,Guatemala,GTM,"Conflict/ Violence,Drought/drier conditions",7.4,4.0,2026-10-01
+Climatic Shocks and Conflict and Violence in Honduras,HND001,Honduras,HND,"Drought/drier conditions,Conflict/ Violence",6.6,4.0,2026-03-01
+Climatic Shocks and Conflict and Violence in Honduras,HND001,Honduras,HND,"Drought/drier conditions,Conflict/ Violence",6.6,4.0,2026-04-01
+Climatic Shocks and Conflict and Violence in Honduras,HND001,Honduras,HND,"Drought/drier conditions,Conflict/ Violence",6.7,4.0,2026-05-01
+Climatic Shocks and Conflict and Violence in Honduras,HND001,Honduras,HND,"Drought/drier conditions,Conflict/ Violence",6.8,4.0,2026-06-01
+Climatic Shocks and Conflict and Violence in Honduras,HND001,Honduras,HND,"Drought/drier conditions,Conflict/ Violence",6.8,4.0,2026-07-01
+Climatic Shocks and Conflict and Violence in Honduras,HND001,Honduras,HND,"Drought/drier conditions,Conflict/ Violence",6.9,4.0,2026-09-01
+Climatic Shocks and Conflict and Violence in Honduras,HND001,Honduras,HND,"Drought/drier conditions,Conflict/ Violence",6.9,4.0,2026-10-01
+Complex crisis in Haiti,HTI001,Haiti,HTI,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions",8.8,5.0,2026-02-01
+Complex crisis in Haiti,HTI001,Haiti,HTI,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions",8.7,5.0,2026-03-01
+Complex crisis in Haiti,HTI001,Haiti,HTI,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Cyclone",8.8,5.0,2026-04-01
+Complex crisis in Haiti,HTI001,Haiti,HTI,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Cyclone",8.8,5.0,2026-05-01
+Complex crisis in Haiti,HTI001,Haiti,HTI,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Cyclone",8.9,5.0,2026-06-01
+Complex crisis in Haiti,HTI001,Haiti,HTI,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Cyclone",8.9,5.0,2026-07-01
+Complex crisis in Haiti,HTI001,Haiti,HTI,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Cyclone",8.9,5.0,2026-09-01
+Complex crisis in Haiti,HTI001,Haiti,HTI,"Conflict/ Violence,Political/economic crisis,Floods,Drought/drier conditions,Cyclone",8.9,5.0,2026-10-01
+Conflict in Papua,IDN002,Indonesia,IDN,Conflict/ Violence,5.4,3.0,2026-02-01
+Conflict in Papua,IDN002,Indonesia,IDN,Conflict/ Violence,5.4,3.0,2026-03-01
+Conflict in Papua,IDN002,Indonesia,IDN,Conflict/ Violence,5.4,3.0,2026-04-01
+Conflict in Papua,IDN002,Indonesia,IDN,Conflict/ Violence,5.3,3.0,2026-05-01
+Conflict in Papua,IDN002,Indonesia,IDN,Conflict/ Violence,5.4,3.0,2026-06-01
+Conflict in Papua,IDN002,Indonesia,IDN,Conflict/ Violence,5.4,3.0,2026-07-01
+Conflict in Papua,IDN002,Indonesia,IDN,Conflict/ Violence,5.4,3.0,2026-09-01
+Conflict in Papua,IDN002,Indonesia,IDN,Conflict/ Violence,5.4,3.0,2026-10-01
+Cyclone Senyar in Indonesia,IDN009,Indonesia,IDN,"Floods,Cyclone",4.4,3.0,2026-02-01
+Cyclone Senyar and floods in Indonesia,IDN009,Indonesia,IDN,"Floods,Cyclone",4.3,3.0,2026-03-01
+Cyclone Senyar and floods in Indonesia,IDN009,Indonesia,IDN,"Floods,Cyclone",4.4,3.0,2026-04-01
+Earthquake East Nusa Tenggara,IDN010,Indonesia,IDN,Earthquake,4.0,2.0,2026-09-01
+Earthquake East Nusa Tenggara,IDN010,Indonesia,IDN,Earthquake,4.0,2.0,2026-10-01
+Displacement from Afghanistan to Iran,IRN004,Iran,IRN,International Displacement,7.7,4.0,2026-02-01
+Displacement from Afghanistan to Iran,IRN004,Iran,IRN,International Displacement,7.9,4.0,2026-03-01
+Displacement from Afghanistan to Iran,IRN004,Iran,IRN,International Displacement,7.7,4.0,2026-04-01
+Displacement from Afghanistan to Iran,IRN004,Iran,IRN,International Displacement,7.8,4.0,2026-05-01
+Displacement from Afghanistan to Iran,IRN004,Iran,IRN,International Displacement,7.7,4.0,2026-06-01
+Displacement from Afghanistan to Iran,IRN004,Iran,IRN,International Displacement,7.8,4.0,2026-07-01
+Displacement from Afghanistan to Iran,IRN004,Iran,IRN,International Displacement,7.7,4.0,2026-09-01
+Displacement from Afghanistan to Iran,IRN004,Iran,IRN,International Displacement,7.7,4.0,2026-10-01
+Conflict in Iran,IRN005,Iran,IRN,"Conflict/ Violence,Political/economic crisis",7.4,4.0,2026-03-01
+Conflict in Iran,IRN005,Iran,IRN,"Conflict/ Violence,Political/economic crisis",7.6,4.0,2026-04-01
+Conflict in Iran,IRN005,Iran,IRN,"Conflict/ Violence,Political/economic crisis",7.8,4.0,2026-05-01
+Conflict in Iran,IRN005,Iran,IRN,"Conflict/ Violence,Political/economic crisis",8.4,5.0,2026-06-01
+Conflict in Iran,IRN005,Iran,IRN,"Conflict/ Violence,Political/economic crisis",8.4,5.0,2026-07-01
+Conflict in Iran,IRN005,Iran,IRN,"Conflict/ Violence,Political/economic crisis",8.4,5.0,2026-09-01
+Conflict in Iran,IRN005,Iran,IRN,"Conflict/ Violence,Political/economic crisis",8.3,5.0,2026-10-01
+Internal displacement in Iraq,IRQ002,Iraq,IRQ,"Conflict/ Violence,Political/economic crisis",6.7,4.0,2026-02-01
+Internal displacement in Iraq,IRQ002,Iraq,IRQ,"Conflict/ Violence,Political/economic crisis",6.7,4.0,2026-03-01
+Internal displacement in Iraq,IRQ002,Iraq,IRQ,"Conflict/ Violence,Political/economic crisis",6.7,4.0,2026-04-01
+Internal displacement in Iraq,IRQ002,Iraq,IRQ,"Conflict/ Violence,Political/economic crisis",6.8,4.0,2026-05-01
+Internal displacement in Iraq,IRQ002,Iraq,IRQ,"Conflict/ Violence,Political/economic crisis",6.9,4.0,2026-06-01
+Internal displacement in Iraq,IRQ002,Iraq,IRQ,"Conflict/ Violence,Political/economic crisis",6.9,4.0,2026-07-01
+Internal displacement in Iraq,IRQ002,Iraq,IRQ,"Conflict/ Violence,Political/economic crisis",6.9,4.0,2026-09-01
+Internal displacement in Iraq,IRQ002,Iraq,IRQ,"Conflict/ Violence,Political/economic crisis",6.9,4.0,2026-10-01
+International Displacement to Italy,ITA002,Italy,ITA,International Displacement,3.9,2.0,2026-02-01
+International Displacement to Italy,ITA002,Italy,ITA,International Displacement,3.9,2.0,2026-03-01
+International Displacement to Italy,ITA002,Italy,ITA,International Displacement,3.9,2.0,2026-04-01
+International Displacement to Italy,ITA002,Italy,ITA,International Displacement,3.9,2.0,2026-05-01
+International Displacement to Italy,ITA002,Italy,ITA,International Displacement,4.0,2.0,2026-06-01
+International Displacement to Italy,ITA002,Italy,ITA,International Displacement,4.0,2.0,2026-07-01
+International Displacement to Italy,ITA002,Italy,ITA,International Displacement,3.8,2.0,2026-09-01
+International Displacement to Italy,ITA002,Italy,ITA,International Displacement,3.8,2.0,2026-10-01
+Hurricane Melissa in Jamaica,JAM002,Jamaica,JAM,"Cyclone,Floods",5.0,3.0,2026-02-01
+Hurricane Melissa in Jamaica,JAM002,Jamaica,JAM,"Cyclone,Floods",5.2,3.0,2026-03-01
+Hurricane Melissa in Jamaica,JAM002,Jamaica,JAM,"Cyclone,Floods",5.1,3.0,2026-04-01
+International displacement from Syria to Jordan,JOR002,Jordan,JOR,International Displacement,5.9,3.0,2026-02-01
+International displacement from Syria to Jordan,JOR002,Jordan,JOR,International Displacement,5.9,3.0,2026-03-01
+International displacement from Syria to Jordan,JOR002,Jordan,JOR,International Displacement,5.9,3.0,2026-04-01
+International displacement from Syria to Jordan,JOR002,Jordan,JOR,International Displacement,5.9,3.0,2026-05-01
+International displacement from Syria to Jordan,JOR002,Jordan,JOR,International Displacement,5.7,3.0,2026-06-01
+International displacement from Syria to Jordan,JOR002,Jordan,JOR,International Displacement,5.7,3.0,2026-07-01
+International displacement from Syria to Jordan,JOR002,Jordan,JOR,International Displacement,5.7,3.0,2026-09-01
+International displacement from Syria to Jordan,JOR002,Jordan,JOR,International Displacement,5.7,3.0,2026-10-01
+International displacement to Kenya,KEN002,Kenya,KEN,International Displacement,5.3,3.0,2026-02-01
+International displacement to Kenya,KEN002,Kenya,KEN,International Displacement,5.6,3.0,2026-03-01
+International displacement to Kenya,KEN002,Kenya,KEN,International Displacement,5.6,3.0,2026-04-01
+International displacement to Kenya,KEN002,Kenya,KEN,International Displacement,5.7,3.0,2026-05-01
+International displacement to Kenya,KEN002,Kenya,KEN,International Displacement,5.9,3.0,2026-06-01
+International displacement to Kenya,KEN002,Kenya,KEN,International Displacement,5.9,3.0,2026-07-01
+International displacement to Kenya,KEN002,Kenya,KEN,International Displacement,5.6,3.0,2026-09-01
+International displacement to Kenya,KEN002,Kenya,KEN,International Displacement,5.6,3.0,2026-10-01
+Drought in ASAL areas of Kenya,KEN003,Kenya,KEN,Drought/drier conditions,6.2,4.0,2026-02-01
+Drought in ASAL areas of Kenya,KEN003,Kenya,KEN,Drought/drier conditions,6.5,4.0,2026-03-01
+Drought in ASAL areas of Kenya,KEN003,Kenya,KEN,Drought/drier conditions,6.7,4.0,2026-04-01
+Drought in ASAL areas of Kenya,KEN003,Kenya,KEN,Drought/drier conditions,6.8,4.0,2026-05-01
+Drought in ASAL areas of Kenya,KEN003,Kenya,KEN,Drought/drier conditions,6.9,4.0,2026-06-01
+Drought in ASAL areas of Kenya,KEN003,Kenya,KEN,Drought/drier conditions,6.9,4.0,2026-07-01
+Drought in ASAL areas of Kenya,KEN003,Kenya,KEN,Drought/drier conditions,6.7,4.0,2026-09-01
+Drought in ASAL areas of Kenya,KEN003,Kenya,KEN,Drought/drier conditions,6.7,4.0,2026-10-01
+Conflict in Cambodia,KHM002,Cambodia,KHM,Conflict/ Violence,4.5,3.0,2026-02-01
+Conflict in Cambodia,KHM002,Cambodia,KHM,Conflict/ Violence,3.9,2.0,2026-03-01
+Conflict in Cambodia,KHM002,Cambodia,KHM,Conflict/ Violence,4.0,2.0,2026-04-01
+International displacement from Syria to Lebanon,LBN002,Lebanon,LBN,International Displacement,6.7,4.0,2026-02-01
+International displacement from Syria to Lebanon,LBN002,Lebanon,LBN,International Displacement,6.0,3.0,2026-03-01
+International displacement from Syria to Lebanon,LBN002,Lebanon,LBN,International Displacement,6.1,4.0,2026-04-01
+International displacement from Syria to Lebanon,LBN002,Lebanon,LBN,International Displacement,6.1,4.0,2026-05-01
+International displacement from Syria to Lebanon,LBN002,Lebanon,LBN,International Displacement,6.2,4.0,2026-06-01
+International displacement from Syria to Lebanon,LBN002,Lebanon,LBN,International Displacement,6.1,4.0,2026-07-01
+International displacement from Syria to Lebanon,LBN002,Lebanon,LBN,International Displacement,6.3,4.0,2026-09-01
+International displacement from Syria to Lebanon,LBN002,Lebanon,LBN,International Displacement,6.3,4.0,2026-10-01
+Complex crisis in Lebanon,LBN006,Lebanon,LBN,"Conflict/ Violence,Political/economic crisis",7.4,4.0,2026-02-01
+Complex crisis in Lebanon,LBN006,Lebanon,LBN,"Conflict/ Violence,Political/economic crisis",7.5,4.0,2026-03-01
+Complex crisis in Lebanon,LBN006,Lebanon,LBN,"Conflict/ Violence,Political/economic crisis",7.7,4.0,2026-04-01
+Complex crisis in Lebanon,LBN006,Lebanon,LBN,"Conflict/ Violence,Political/economic crisis",7.8,4.0,2026-05-01
+Complex crisis in Lebanon,LBN006,Lebanon,LBN,"Conflict/ Violence,Political/economic crisis",8.0,4.0,2026-06-01
+Complex crisis in Lebanon,LBN006,Lebanon,LBN,"Conflict/ Violence,Political/economic crisis",8.0,4.0,2026-07-01
+Complex crisis in Lebanon,LBN006,Lebanon,LBN,"Conflict/ Violence,Political/economic crisis",8.1,5.0,2026-09-01
+Complex crisis in Lebanon,LBN006,Lebanon,LBN,"Conflict/ Violence,Political/economic crisis",8.0,4.0,2026-10-01
+International displacement to Libya,LBY002,Libya,LBY,International Displacement,6.4,4.0,2026-02-01
+International displacement to Libya,LBY002,Libya,LBY,International Displacement,6.4,4.0,2026-03-01
+International displacement to Libya,LBY002,Libya,LBY,International Displacement,6.4,4.0,2026-04-01
+International displacement to Libya,LBY002,Libya,LBY,International Displacement,6.5,4.0,2026-05-01
+International displacement to Libya,LBY002,Libya,LBY,International Displacement,6.4,4.0,2026-06-01
+International displacement to Libya,LBY002,Libya,LBY,International Displacement,6.4,4.0,2026-07-01
+International displacement to Libya,LBY002,Libya,LBY,International Displacement,6.4,4.0,2026-09-01
+International displacement to Libya,LBY002,Libya,LBY,International Displacement,6.3,4.0,2026-10-01
+Displacement from Sudan to Libya,LBY004,Libya,LBY,International Displacement,6.3,4.0,2026-02-01
+Displacement from Sudan to Libya,LBY004,Libya,LBY,International Displacement,6.3,4.0,2026-03-01
+Displacement from Sudan to Libya,LBY004,Libya,LBY,International Displacement,6.3,4.0,2026-04-01
+Displacement from Sudan to Libya,LBY004,Libya,LBY,International Displacement,6.4,4.0,2026-05-01
+Displacement from Sudan to Libya,LBY004,Libya,LBY,International Displacement,6.4,4.0,2026-06-01
+Displacement from Sudan to Libya,LBY004,Libya,LBY,International Displacement,6.4,4.0,2026-07-01
+Displacement from Sudan to Libya,LBY004,Libya,LBY,International Displacement,6.3,4.0,2026-09-01
+Displacement from Sudan to Libya,LBY004,Libya,LBY,International Displacement,6.3,4.0,2026-10-01
+Cyclone Ditwah in Sri lanka,LKA007,Sri Lanka,LKA,Cyclone,6.2,4.0,2026-02-01
+Cyclone Ditwah in Sri lanka,LKA007,Sri Lanka,LKA,Cyclone,6.2,4.0,2026-03-01
+Cyclone Ditwah in Sri lanka,LKA007,Sri Lanka,LKA,Cyclone,6.1,4.0,2026-04-01
+Drought in Lesotho,LSO004,Lesotho,LSO,Drought/drier conditions,4.7,3.0,2026-02-01
+Drought in Lesotho,LSO004,Lesotho,LSO,Drought/drier conditions,4.7,3.0,2026-03-01
+Drought in Lesotho,LSO004,Lesotho,LSO,Drought/drier conditions,4.7,3.0,2026-09-01
+Drought in Lesotho,LSO004,Lesotho,LSO,Drought/drier conditions,4.8,3.0,2026-10-01
+International displacement to Morocco,MAR002,Morocco,MAR,International Displacement,3.3,2.0,2026-02-01
+International displacement to Morocco,MAR002,Morocco,MAR,International Displacement,3.3,2.0,2026-03-01
+International displacement to Morocco,MAR002,Morocco,MAR,International Displacement,3.2,2.0,2026-04-01
+International displacement to Morocco,MAR002,Morocco,MAR,International Displacement,3.2,2.0,2026-05-01
+International displacement to Morocco,MAR002,Morocco,MAR,International Displacement,3.5,2.0,2026-06-01
+International displacement to Morocco,MAR002,Morocco,MAR,International Displacement,3.5,2.0,2026-07-01
+International displacement to Morocco,MAR002,Morocco,MAR,International Displacement,3.6,2.0,2026-09-01
+International displacement to Morocco,MAR002,Morocco,MAR,International Displacement,3.6,2.0,2026-10-01
+Floods in northern Morocco,MAR004,Morocco,MAR,Floods,4.9,3.0,2026-02-01
+Floods in northern Morocco,MAR004,Morocco,MAR,Floods,4.9,3.0,2026-03-01
+Floods in northern Morocco,MAR004,Morocco,MAR,Floods,4.9,3.0,2026-04-01
+Floods in northern Morocco,MAR004,Morocco,MAR,Floods,4.9,3.0,2026-05-01
+Displacement from Ukraine to Moldova,MDA002,Moldova,MDA,International Displacement,4.3,3.0,2026-02-01
+Drought in Southern Madagascar,MDG002,Madagascar,MDG,Drought/drier conditions,5.8,3.0,2026-02-01
+Drought in Southern Madagascar,MDG002,Madagascar,MDG,Drought/drier conditions,5.8,3.0,2026-03-01
+Drought in Southern Madagascar,MDG002,Madagascar,MDG,Drought/drier conditions,5.8,3.0,2026-04-01
+Drought in Southern Madagascar,MDG002,Madagascar,MDG,Drought/drier conditions,5.8,3.0,2026-05-01
+Drought in Southern Madagascar,MDG002,Madagascar,MDG,Drought/drier conditions,5.8,3.0,2026-06-01
+Drought in Southern Madagascar,MDG002,Madagascar,MDG,Drought/drier conditions,6.0,3.0,2026-07-01
+Drought in Southern Madagascar,MDG002,Madagascar,MDG,Drought/drier conditions,6.0,3.0,2026-09-01
+Drought in Southern Madagascar,MDG002,Madagascar,MDG,Drought/drier conditions,6.3,4.0,2026-10-01
+2026 Rainy and Cyclone season,MDG010,Madagascar,MDG,"Cyclone,Floods",5.1,3.0,2026-02-01
+2026 Rainy and Cyclone season,MDG010,Madagascar,MDG,"Cyclone,Floods",5.1,3.0,2026-02-01
+2026 Rainy and Cyclone season in Madagascar,MDG010,Madagascar,MDG,"Cyclone,Floods",5.1,3.0,2026-03-01
+2026 Rainy and Cyclone season in Madagascar,MDG010,Madagascar,MDG,"Cyclone,Floods",5.3,3.0,2026-04-01
+2026 Rainy and Cyclone season in Madagascar,MDG010,Madagascar,MDG,"Cyclone,Floods",5.2,3.0,2026-05-01
+2026 Rainy and Cyclone season in Madagascar,MDG010,Madagascar,MDG,"Cyclone,Floods",5.4,3.0,2026-06-01
+International Displacement to Mexico,MEX003,Mexico,MEX,International Displacement,5.5,3.0,2026-02-01
+International Displacement to Mexico,MEX003,Mexico,MEX,International Displacement,5.6,3.0,2026-03-01
+International Displacement to Mexico,MEX003,Mexico,MEX,International Displacement,5.5,3.0,2026-04-01
+International Displacement to Mexico,MEX003,Mexico,MEX,International Displacement,5.6,3.0,2026-05-01
+International Displacement to Mexico,MEX003,Mexico,MEX,International Displacement,5.8,3.0,2026-06-01
+International Displacement to Mexico,MEX003,Mexico,MEX,International Displacement,5.8,3.0,2026-07-01
+International Displacement to Mexico,MEX003,Mexico,MEX,International Displacement,5.8,3.0,2026-09-01
+International Displacement to Mexico,MEX003,Mexico,MEX,International Displacement,5.8,3.0,2026-10-01
+Complex crisis in Mali,MLI001,Mali,MLI,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis",8.3,5.0,2026-02-01
+Complex crisis in Mali,MLI001,Mali,MLI,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis",8.3,5.0,2026-03-01
+Complex crisis in Mali,MLI001,Mali,MLI,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis",8.3,5.0,2026-04-01
+Complex crisis in Mali,MLI001,Mali,MLI,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis",8.4,5.0,2026-05-01
+Complex crisis in Mali,MLI001,Mali,MLI,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis",8.6,5.0,2026-06-01
+Complex crisis in Mali,MLI001,Mali,MLI,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis",8.6,5.0,2026-07-01
+Complex crisis in Mali,MLI001,Mali,MLI,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis",8.6,5.0,2026-09-01
+Complex crisis in Mali,MLI001,Mali,MLI,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis",8.6,5.0,2026-10-01
+Complex crisis in Myanmar,MMR008,Myanmar,MMR,"Conflict/ Violence,Earthquake,International Displacement,Cyclone,Floods",8.1,5.0,2026-02-01
+Complex crisis in Myanmar,MMR008,Myanmar,MMR,"Conflict/ Violence,Earthquake,International Displacement,Cyclone,Floods",8.8,5.0,2026-03-01
+Complex crisis in Myanmar,MMR008,Myanmar,MMR,"Conflict/ Violence,Earthquake,International Displacement,Cyclone,Floods",8.8,5.0,2026-04-01
+Complex crisis in Myanmar,MMR008,Myanmar,MMR,"Conflict/ Violence,Earthquake,International Displacement,Cyclone,Floods",8.9,5.0,2026-05-01
+Complex crisis in Myanmar,MMR008,Myanmar,MMR,"Conflict/ Violence,Earthquake,International Displacement,Cyclone,Floods",9.5,5.0,2026-06-01
+Complex crisis in Myanmar,MMR008,Myanmar,MMR,"Conflict/ Violence,Earthquake,International Displacement,Cyclone,Floods",9.5,5.0,2026-07-01
+Complex crisis in Myanmar,MMR008,Myanmar,MMR,"Conflict/ Violence,Earthquake,International Displacement,Cyclone,Floods",9.5,5.0,2026-09-01
+Complex crisis in Myanmar,MMR008,Myanmar,MMR,"Conflict/ Violence,Earthquake,International Displacement,Cyclone,Floods",9.5,5.0,2026-10-01
+Conflict in northern Mozambique,MOZ004,Mozambique,MOZ,Conflict/ Violence,6.9,4.0,2026-02-01
+Conflict in northern Mozambique,MOZ004,Mozambique,MOZ,Conflict/ Violence,6.9,4.0,2026-03-01
+Conflict in northern Mozambique,MOZ004,Mozambique,MOZ,Conflict/ Violence,6.9,4.0,2026-04-01
+Conflict in northern Mozambique,MOZ004,Mozambique,MOZ,Conflict/ Violence,7.0,4.0,2026-05-01
+Conflict in northern Mozambique,MOZ004,Mozambique,MOZ,Conflict/ Violence,7.2,4.0,2026-06-01
+Conflict in northern Mozambique,MOZ004,Mozambique,MOZ,Conflict/ Violence,7.2,4.0,2026-07-01
+Conflict in northern Mozambique,MOZ004,Mozambique,MOZ,Conflict/ Violence,7.2,4.0,2026-09-01
+Conflict in northern Mozambique,MOZ004,Mozambique,MOZ,Conflict/ Violence,7.2,4.0,2026-10-01
+2026 Cyclones and rains in Mozambique,MOZ014,Mozambique,MOZ,"Floods,Cyclone",5.8,3.0,2026-03-01
+2026 Cyclones and rains in Mozambique,MOZ014,Mozambique,MOZ,"Floods,Cyclone",5.9,3.0,2026-04-01
+2026 Cyclones and rains in Mozambique,MOZ014,Mozambique,MOZ,"Floods,Cyclone",5.6,3.0,2026-05-01
+2026 Cyclones and rains in Mozambique,MOZ014,Mozambique,MOZ,"Floods,Cyclone",5.7,3.0,2026-06-01
+2026 Cyclones and rains in Mozambique,MOZ014,Mozambique,MOZ,"Floods,Cyclone",5.6,3.0,2026-07-01
+Displacement from Mali to Mauritania,MRT002,Mauritania,MRT,International Displacement,5.0,3.0,2026-02-01
+Displacement from Mali to Mauritania,MRT002,Mauritania,MRT,International Displacement,5.2,3.0,2026-03-01
+Displacement from Mali to Mauritania,MRT002,Mauritania,MRT,International Displacement,5.2,3.0,2026-04-01
+Displacement from Mali to Mauritania,MRT002,Mauritania,MRT,International Displacement,5.2,3.0,2026-05-01
+Displacement from Mali to Mauritania,MRT002,Mauritania,MRT,International Displacement,5.1,3.0,2026-06-01
+Displacement from Mali to Mauritania,MRT002,Mauritania,MRT,International Displacement,5.1,3.0,2026-07-01
+Displacement from Mali to Mauritania,MRT002,Mauritania,MRT,International Displacement,5.2,3.0,2026-09-01
+Displacement from Mali to Mauritania,MRT002,Mauritania,MRT,International Displacement,5.2,3.0,2026-10-01
+Climatic shocks in Mauritania,MRT003,Mauritania,MRT,"Drought/drier conditions,Floods",5.2,3.0,2026-02-01
+Climatic shocks in Mauritania,MRT003,Mauritania,MRT,"Drought/drier conditions,Floods",5.2,3.0,2026-03-01
+Climatic shocks in Mauritania,MRT003,Mauritania,MRT,"Drought/drier conditions,Floods",5.2,3.0,2026-04-01
+Climatic shocks in Mauritania,MRT003,Mauritania,MRT,"Drought/drier conditions,Floods",5.2,3.0,2026-05-01
+Climatic shocks in Mauritania,MRT003,Mauritania,MRT,"Drought/drier conditions,Floods",5.2,3.0,2026-06-01
+Climatic shocks in Mauritania,MRT003,Mauritania,MRT,"Drought/drier conditions,Floods",5.2,3.0,2026-07-01
+Climatic shocks in Mauritania,MRT003,Mauritania,MRT,"Drought/drier conditions,Floods",5.2,3.0,2026-09-01
+Climatic shocks in Mauritania,MRT003,Mauritania,MRT,"Drought/drier conditions,Floods",5.2,3.0,2026-10-01
+Climatic shocks in Malawi,MWI002,Malawi,MWI,"Drought/drier conditions,Cyclone,Floods,Political/economic crisis",6.5,4.0,2026-02-01
+Climatic shocks in Malawi,MWI002,Malawi,MWI,"Drought/drier conditions,Cyclone,Floods,Political/economic crisis",6.5,4.0,2026-03-01
+Climatic shocks in Malawi,MWI002,Malawi,MWI,"Drought/drier conditions,Cyclone,Floods,Political/economic crisis",6.7,4.0,2026-04-01
+Climatic shocks in Malawi,MWI002,Malawi,MWI,"Drought/drier conditions,Cyclone,Floods,Political/economic crisis",6.7,4.0,2026-05-01
+Climatic shocks in Malawi,MWI002,Malawi,MWI,"Drought/drier conditions,Cyclone,Floods,Political/economic crisis",7.0,4.0,2026-06-01
+Climatic shocks in Malawi,MWI002,Malawi,MWI,"Drought/drier conditions,Cyclone,Floods,Political/economic crisis",7.0,4.0,2026-07-01
+Climatic shocks in Malawi,MWI002,Malawi,MWI,"Drought/drier conditions,Cyclone,Floods,Political/economic crisis",6.6,4.0,2026-09-01
+Climatic shocks in Malawi,MWI002,Malawi,MWI,"Drought/drier conditions,Cyclone,Floods,Political/economic crisis",6.8,4.0,2026-10-01
+International Displacement to Malaysia,MYS001,Malaysia,MYS,International Displacement,3.9,2.0,2026-02-01
+International Displacement to Malaysia,MYS001,Malaysia,MYS,International Displacement,4.0,2.0,2026-03-01
+International Displacement to Malaysia,MYS001,Malaysia,MYS,International Displacement,4.0,2.0,2026-04-01
+International Displacement to Malaysia,MYS001,Malaysia,MYS,International Displacement,3.9,2.0,2026-05-01
+International Displacement to Malaysia,MYS001,Malaysia,MYS,International Displacement,3.7,2.0,2026-06-01
+International Displacement to Malaysia,MYS001,Malaysia,MYS,International Displacement,3.8,2.0,2026-07-01
+International Displacement to Malaysia,MYS001,Malaysia,MYS,International Displacement,3.8,2.0,2026-09-01
+International Displacement to Malaysia,MYS001,Malaysia,MYS,International Displacement,3.7,2.0,2026-10-01
+Drought in Namibia,NAM002,Namibia,NAM,Drought/drier conditions,5.5,3.0,2026-02-01
+Drought in Namibia,NAM002,Namibia,NAM,Drought/drier conditions,5.5,3.0,2026-03-01
+Drought in Namibia,NAM002,Namibia,NAM,Drought/drier conditions,5.3,3.0,2026-04-01
+Drought in Namibia,NAM002,Namibia,NAM,Drought/drier conditions,5.3,3.0,2026-05-01
+Drought in Namibia,NAM002,Namibia,NAM,Drought/drier conditions,5.3,3.0,2026-06-01
+Drought in Namibia,NAM002,Namibia,NAM,Drought/drier conditions,5.3,3.0,2026-07-01
+Drought in Namibia,NAM002,Namibia,NAM,Drought/drier conditions,5.3,3.0,2026-09-01
+Drought in Namibia,NAM002,Namibia,NAM,Drought/drier conditions,5.3,3.0,2026-10-01
+Complex crisis in Niger,NER006,Niger,NER,"Conflict/ Violence,Drought/drier conditions,Floods",7.2,4.0,2026-02-01
+Complex crisis in Niger,NER006,Niger,NER,"Conflict/ Violence,Drought/drier conditions,Floods",7.2,4.0,2026-03-01
+Complex crisis in Niger,NER006,Niger,NER,"Conflict/ Violence,Drought/drier conditions,Floods",7.2,4.0,2026-04-01
+Complex crisis in Niger,NER006,Niger,NER,"Conflict/ Violence,Drought/drier conditions,Floods",7.3,4.0,2026-05-01
+Complex crisis in Niger,NER006,Niger,NER,"Conflict/ Violence,Drought/drier conditions,Floods",7.7,4.0,2026-06-01
+Complex crisis in Niger,NER006,Niger,NER,"Conflict/ Violence,Drought/drier conditions,Floods",7.8,4.0,2026-07-01
+Complex crisis in Niger,NER006,Niger,NER,"Conflict/ Violence,Drought/drier conditions,Floods",7.8,4.0,2026-09-01
+Complex crisis in Niger,NER006,Niger,NER,"Conflict/ Violence,Drought/drier conditions,Floods",7.7,4.0,2026-10-01
+Conflict in the BAY states,NGA004,Nigeria,NGA,Conflict/ Violence,8.4,5.0,2026-02-01
+Conflict in the BAY states,NGA004,Nigeria,NGA,Conflict/ Violence,8.4,5.0,2026-03-01
+Conflict in the BAY states,NGA004,Nigeria,NGA,Conflict/ Violence,8.4,5.0,2026-04-01
+Conflict in the BAY states,NGA004,Nigeria,NGA,Conflict/ Violence,8.5,5.0,2026-05-01
+Conflict in the BAY states,NGA004,Nigeria,NGA,Conflict/ Violence,8.6,5.0,2026-06-01
+Conflict in the BAY states,NGA004,Nigeria,NGA,Conflict/ Violence,8.6,5.0,2026-07-01
+Conflict in the BAY states,NGA004,Nigeria,NGA,Conflict/ Violence,8.6,5.0,2026-09-01
+Conflict in the BAY states,NGA004,Nigeria,NGA,Conflict/ Violence,8.6,5.0,2026-10-01
+Conflict in North West Nigeria,NGA007,Nigeria,NGA,Conflict/ Violence,7.4,4.0,2026-02-01
+Conflict in North West Nigeria,NGA007,Nigeria,NGA,Conflict/ Violence,7.4,4.0,2026-03-01
+Conflict in North West Nigeria,NGA007,Nigeria,NGA,Conflict/ Violence,7.3,4.0,2026-04-01
+Conflict in North West Nigeria,NGA007,Nigeria,NGA,Conflict/ Violence,7.5,4.0,2026-05-01
+Conflict in North West Nigeria,NGA007,Nigeria,NGA,Conflict/ Violence,7.8,4.0,2026-06-01
+Conflict in North West Nigeria,NGA007,Nigeria,NGA,Conflict/ Violence,7.7,4.0,2026-07-01
+Conflict in North West Nigeria,NGA007,Nigeria,NGA,Conflict/ Violence,7.9,4.0,2026-09-01
+Conflict in North West Nigeria,NGA007,Nigeria,NGA,Conflict/ Violence,7.9,4.0,2026-10-01
+International displacement from Cameroon to Nigeria,NGA008,Nigeria,NGA,International Displacement,4.3,3.0,2026-02-01
+International displacement from Cameroon to Nigeria,NGA008,Nigeria,NGA,International Displacement,4.3,3.0,2026-03-01
+International displacement from Cameroon to Nigeria,NGA008,Nigeria,NGA,International Displacement,4.3,3.0,2026-04-01
+International displacement from Cameroon to Nigeria,NGA008,Nigeria,NGA,International Displacement,4.4,3.0,2026-05-01
+International displacement from Cameroon to Nigeria,NGA008,Nigeria,NGA,International Displacement,4.6,3.0,2026-06-01
+International displacement from Cameroon to Nigeria,NGA008,Nigeria,NGA,International Displacement,4.6,3.0,2026-07-01
+International displacement from Cameroon to Nigeria,NGA008,Nigeria,NGA,International Displacement,4.6,3.0,2026-09-01
+International displacement from Cameroon to Nigeria,NGA008,Nigeria,NGA,International Displacement,4.6,3.0,2026-10-01
+Conflict in North Central Nigeria,NGA010,Nigeria,NGA,Conflict/ Violence,7.1,4.0,2026-02-01
+Conflict in North Central Nigeria,NGA010,Nigeria,NGA,Conflict/ Violence,7.1,4.0,2026-03-01
+Conflict in North Central Nigeria,NGA010,Nigeria,NGA,Conflict/ Violence,7.1,4.0,2026-04-01
+Conflict in North Central Nigeria,NGA010,Nigeria,NGA,Conflict/ Violence,7.2,4.0,2026-05-01
+Conflict in North Central Nigeria,NGA010,Nigeria,NGA,Conflict/ Violence,7.3,4.0,2026-06-01
+Conflict in North Central Nigeria,NGA010,Nigeria,NGA,Conflict/ Violence,7.3,4.0,2026-07-01
+Conflict in North Central Nigeria,NGA010,Nigeria,NGA,Conflict/ Violence,7.4,4.0,2026-09-01
+Conflict in North Central Nigeria,NGA010,Nigeria,NGA,Conflict/ Violence,7.4,4.0,2026-10-01
+Floods in Nepal,NPL002,Nepal,NPL,Floods,4.5,3.0,2026-09-01
+Floods in Nepal,NPL002,Nepal,NPL,Floods,4.5,3.0,2026-10-01
+Floods and political and economic crisis ,PAK006,Pakistan,PAK,"Floods,Political/economic crisis",7.9,4.0,2026-02-01
+Floods and political and economic crisis ,PAK006,Pakistan,PAK,"Floods,Political/economic crisis",8.3,5.0,2026-03-01
+Climatic Shocks in Pakistan,PAK006,Pakistan,PAK,"Floods,Conflict/ Violence,Drought/drier conditions",8.0,4.0,2026-04-01
+Climatic Shocks in Pakistan,PAK006,Pakistan,PAK,"Floods,Conflict/ Violence,Drought/drier conditions",8.0,4.0,2026-05-01
+Climatic Shocks in Pakistan,PAK006,Pakistan,PAK,"Floods,Conflict/ Violence,Drought/drier conditions",7.8,4.0,2026-06-01
+Climatic Shocks in Pakistan,PAK006,Pakistan,PAK,"Floods,Conflict/ Violence,Drought/drier conditions",7.9,4.0,2026-07-01
+Climatic Shocks in Pakistan,PAK006,Pakistan,PAK,"Floods,Conflict/ Violence,Drought/drier conditions",7.9,4.0,2026-09-01
+Climatic Shocks in Pakistan,PAK006,Pakistan,PAK,"Floods,Conflict/ Violence,Drought/drier conditions",7.9,4.0,2026-10-01
+Displacement from Afghanistan to Pakistan,PAK007,Pakistan,PAK,International Displacement,7.3,4.0,2026-02-01
+Displacement from Afghanistan to Pakistan,PAK007,Pakistan,PAK,International Displacement,7.3,4.0,2026-03-01
+Displacement from Afghanistan to Pakistan,PAK007,Pakistan,PAK,International Displacement,6.5,4.0,2026-04-01
+Displacement from Afghanistan to Pakistan,PAK007,Pakistan,PAK,International Displacement,6.6,4.0,2026-05-01
+Displacement from Afghanistan to Pakistan,PAK007,Pakistan,PAK,International Displacement,6.4,4.0,2026-06-01
+Displacement from Afghanistan to Pakistan,PAK007,Pakistan,PAK,International Displacement,6.5,4.0,2026-07-01
+Displacement from Afghanistan to Pakistan,PAK007,Pakistan,PAK,International Displacement,6.4,4.0,2026-09-01
+Displacement from Afghanistan to Pakistan,PAK007,Pakistan,PAK,International Displacement,6.3,4.0,2026-10-01
+2025 Monsoon Floods,PAK009,Pakistan,PAK,Floods,6.7,4.0,2026-02-01
+Displacement from Venezuela to Panama,PAN002,Panama,PAN,International Displacement,3.8,2.0,2026-02-01
+Displacement from Venezuela to Panama,PAN002,Panama,PAN,International Displacement,4.0,2.0,2026-03-01
+Displacement from Venezuela to Panama,PAN002,Panama,PAN,International Displacement,3.9,2.0,2026-04-01
+Displacement from Venezuela to Panama,PAN002,Panama,PAN,International Displacement,3.9,2.0,2026-05-01
+Displacement from Venezuela to Panama,PAN002,Panama,PAN,International Displacement,3.8,2.0,2026-06-01
+Displacement from Venezuela to Panama,PAN002,Panama,PAN,International Displacement,3.8,2.0,2026-07-01
+Displacement from Venezuela to Panama,PAN002,Panama,PAN,International Displacement,3.8,2.0,2026-09-01
+Displacement from Venezuela to Panama,PAN002,Panama,PAN,International Displacement,3.8,2.0,2026-10-01
+Displacement from Venezuela to Peru,PER002,Peru,PER,International Displacement,6.0,3.0,2026-02-01
+Displacement from Venezuela to Peru,PER002,Peru,PER,International Displacement,6.0,3.0,2026-03-01
+Displacement from Venezuela to Peru,PER002,Peru,PER,International Displacement,6.0,3.0,2026-04-01
+Displacement from Venezuela to Peru,PER002,Peru,PER,International Displacement,6.0,3.0,2026-05-01
+Displacement from Venezuela to Peru,PER002,Peru,PER,International Displacement,6.0,3.0,2026-06-01
+Displacement from Venezuela to Peru,PER002,Peru,PER,International Displacement,6.0,3.0,2026-07-01
+Displacement from Venezuela to Peru,PER002,Peru,PER,International Displacement,6.0,3.0,2026-09-01
+Displacement from Venezuela to Peru,PER002,Peru,PER,International Displacement,6.0,3.0,2026-10-01
+Conflict in Mindanao,PHL003,Philippines,PHL,Conflict/ Violence,4.2,3.0,2026-02-01
+Conflict in Mindanao,PHL003,Philippines,PHL,Conflict/ Violence,4.1,3.0,2026-03-01
+Conflict in Mindanao,PHL003,Philippines,PHL,Conflict/ Violence,4.1,3.0,2026-04-01
+Conflict in Mindanao,PHL003,Philippines,PHL,Conflict/ Violence,4.1,3.0,2026-05-01
+Conflict in Mindanao,PHL003,Philippines,PHL,Conflict/ Violence,4.9,3.0,2026-06-01
+Conflict in Mindanao,PHL003,Philippines,PHL,Conflict/ Violence,5.0,3.0,2026-07-01
+Conflict in Mindanao,PHL003,Philippines,PHL,Conflict/ Violence,4.9,3.0,2026-09-01
+Conflict in Mindanao,PHL003,Philippines,PHL,Conflict/ Violence,4.9,3.0,2026-10-01
+2025 Southwest Monsoon Floods and Cyclones,PHL018,Philippines,PHL,"Floods,Cyclone",5.3,3.0,2026-02-01
+2025 Southwest Monsoon Floods and Cyclones,PHL018,Philippines,PHL,"Floods,Cyclone",5.3,3.0,2026-03-01
+"2025 Earthquake in Regions VII, XI and XIII",PHL019,Philippines,PHL,Earthquake,3.3,2.0,2026-02-01
+"2025 Earthquake in Regions VII, XI and XIII",PHL019,Philippines,PHL,Earthquake,3.3,2.0,2026-03-01
+2026 Sarangani Earthquake,PHL020,Philippines,PHL,Earthquake,5.7,3.0,2026-07-01
+2026 Sarangani Earthquake,PHL020,Philippines,PHL,Earthquake,5.6,3.0,2026-09-01
+2026 Sarangani Earthquake,PHL020,Philippines,PHL,Earthquake,5.6,3.0,2026-10-01
+"Southwest Monsoon, Floods and Tropical Cyclones",PHL021,Philippines,PHL,"Cyclone,Floods,Monsoon",4.4,3.0,2026-09-01
+"Southwest Monsoon, Floods and Tropical Cyclones",PHL021,Philippines,PHL,"Cyclone,Floods,Monsoon",4.1,3.0,2026-10-01
+Conflict in Highlands,PNG003,Papua New Guinea,PNG,Conflict/ Violence,3.6,2.0,2026-02-01
+Conflict in the West Bank,PSE003,Palestine,PSE,Conflict/ Violence,7.2,4.0,2026-02-01
+Conflict in the West Bank,PSE003,Palestine,PSE,Conflict/ Violence,7.2,4.0,2026-03-01
+Conflict in the West Bank,PSE003,Palestine,PSE,Conflict/ Violence,7.2,4.0,2026-04-01
+Conflict in the West Bank,PSE003,Palestine,PSE,Conflict/ Violence,7.3,4.0,2026-05-01
+Conflict in the West Bank,PSE003,Palestine,PSE,Conflict/ Violence,7.3,4.0,2026-06-01
+Conflict in the West Bank,PSE003,Palestine,PSE,Conflict/ Violence,7.3,4.0,2026-07-01
+Conflict in the West Bank,PSE003,Palestine,PSE,Conflict/ Violence,7.3,4.0,2026-09-01
+Conflict in the West Bank,PSE003,Palestine,PSE,Conflict/ Violence,7.3,4.0,2026-10-01
+Conflict in Gaza,PSE004,Palestine,PSE,Conflict/ Violence,8.1,5.0,2026-02-01
+Conflict in Gaza,PSE004,Palestine,PSE,Conflict/ Violence,8.1,5.0,2026-03-01
+Conflict in Gaza,PSE004,Palestine,PSE,Conflict/ Violence,8.1,5.0,2026-04-01
+Conflict in Gaza,PSE004,Palestine,PSE,Conflict/ Violence,8.1,5.0,2026-05-01
+Conflict in Gaza,PSE004,Palestine,PSE,Conflict/ Violence,8.1,5.0,2026-06-01
+Conflict in Gaza,PSE004,Palestine,PSE,Conflict/ Violence,8.1,5.0,2026-07-01
+Conflict in Gaza,PSE004,Palestine,PSE,Conflict/ Violence,8.1,5.0,2026-09-01
+Conflict in Gaza,PSE004,Palestine,PSE,Conflict/ Violence,8.1,5.0,2026-10-01
+International displacement to Rwanda,RWA002,Rwanda,RWA,International Displacement,4.9,3.0,2026-02-01
+International displacement to Rwanda,RWA002,Rwanda,RWA,International Displacement,4.9,3.0,2026-03-01
+Complex crisis in Sudan,SDN001,Sudan,SDN,"International Displacement,Conflict/ Violence,Political/economic crisis",9.7,5.0,2026-02-01
+Complex crisis in Sudan,SDN001,Sudan,SDN,"International Displacement,Conflict/ Violence,Political/economic crisis",9.6,5.0,2026-03-01
+Complex crisis in Sudan,SDN001,Sudan,SDN,"International Displacement,Conflict/ Violence,Political/economic crisis",9.6,5.0,2026-04-01
+Complex crisis in Sudan,SDN001,Sudan,SDN,"International Displacement,Conflict/ Violence,Political/economic crisis",9.6,5.0,2026-05-01
+Complex crisis in Sudan,SDN001,Sudan,SDN,"International Displacement,Conflict/ Violence,Political/economic crisis",9.5,5.0,2026-06-01
+Complex crisis in Sudan,SDN001,Sudan,SDN,"International Displacement,Conflict/ Violence,Political/economic crisis",9.6,5.0,2026-07-01
+Complex crisis in Sudan,SDN001,Sudan,SDN,"International Displacement,Conflict/ Violence,Political/economic crisis",9.5,5.0,2026-09-01
+Complex crisis in Sudan,SDN001,Sudan,SDN,"International Displacement,Conflict/ Violence,Political/economic crisis",9.5,5.0,2026-10-01
+Political and Economic crisis in El Salvador,SLV001,El Salvador,SLV,Political/economic crisis,5.7,3.0,2026-03-01
+Political and Economic crisis in El Salvador,SLV001,El Salvador,SLV,Political/economic crisis,5.7,3.0,2026-04-01
+Political and Economic crisis in El Salvador,SLV001,El Salvador,SLV,Political/economic crisis,5.7,3.0,2026-05-01
+Political and Economic crisis in El Salvador,SLV001,El Salvador,SLV,Political/economic crisis,5.7,3.0,2026-06-01
+Political and Economic crisis in El Salvador,SLV001,El Salvador,SLV,Political/economic crisis,5.8,3.0,2026-07-01
+Political and Economic crisis in El Salvador,SLV001,El Salvador,SLV,Political/economic crisis,5.8,3.0,2026-09-01
+Political and Economic crisis in El Salvador,SLV001,El Salvador,SLV,Political/economic crisis,5.8,3.0,2026-10-01
+Complex crisis in Somalia,SOM001,Somalia,SOM,"Conflict/ Violence,International Displacement,Floods,Drought/drier conditions",8.6,5.0,2026-02-01
+Complex crisis in Somalia,SOM001,Somalia,SOM,"Conflict/ Violence,International Displacement,Floods,Drought/drier conditions",8.6,5.0,2026-03-01
+Complex crisis in Somalia,SOM001,Somalia,SOM,"Conflict/ Violence,International Displacement,Floods,Drought/drier conditions",8.7,5.0,2026-04-01
+Complex crisis in Somalia,SOM001,Somalia,SOM,"Conflict/ Violence,International Displacement,Floods,Drought/drier conditions",8.8,5.0,2026-05-01
+Complex crisis in Somalia,SOM001,Somalia,SOM,"Conflict/ Violence,International Displacement,Floods,Drought/drier conditions",8.8,5.0,2026-06-01
+Complex crisis in Somalia,SOM001,Somalia,SOM,"Conflict/ Violence,International Displacement,Floods,Drought/drier conditions",8.8,5.0,2026-07-01
+Complex crisis in Somalia,SOM001,Somalia,SOM,"Conflict/ Violence,International Displacement,Floods,Drought/drier conditions",8.7,5.0,2026-09-01
+Complex crisis in Somalia,SOM001,Somalia,SOM,"Conflict/ Violence,International Displacement,Floods,Drought/drier conditions",8.8,5.0,2026-10-01
+International displacement to Somalia,SOM002,Somalia,SOM,International Displacement,4.1,3.0,2026-02-01
+International displacement to Somalia,SOM002,Somalia,SOM,International Displacement,4.1,3.0,2026-03-01
+International displacement to Somalia,SOM002,Somalia,SOM,International Displacement,4.1,3.0,2026-04-01
+International displacement to Somalia,SOM002,Somalia,SOM,International Displacement,4.0,2.0,2026-05-01
+International displacement to Somalia,SOM002,Somalia,SOM,International Displacement,4.1,3.0,2026-06-01
+International displacement to Somalia,SOM002,Somalia,SOM,International Displacement,4.1,3.0,2026-07-01
+International displacement to Somalia,SOM002,Somalia,SOM,International Displacement,4.1,3.0,2026-09-01
+International displacement to Somalia,SOM002,Somalia,SOM,International Displacement,4.1,3.0,2026-10-01
+Complex crisis in South Sudan,SSD001,South Sudan,SSD,"Conflict/ Violence,Floods,Political/economic crisis,International Displacement",9.3,5.0,2026-02-01
+Complex crisis in South Sudan,SSD001,South Sudan,SSD,"Conflict/ Violence,Floods,Political/economic crisis,International Displacement",9.3,5.0,2026-03-01
+Complex crisis in South Sudan,SSD001,South Sudan,SSD,"Conflict/ Violence,Floods,Political/economic crisis,International Displacement",9.3,5.0,2026-04-01
+Complex crisis in South Sudan,SSD001,South Sudan,SSD,"Conflict/ Violence,Floods,Political/economic crisis,International Displacement",9.4,5.0,2026-05-01
+Complex crisis in South Sudan,SSD001,South Sudan,SSD,"Conflict/ Violence,Floods,Political/economic crisis,International Displacement",9.5,5.0,2026-06-01
+Complex crisis in South Sudan,SSD001,South Sudan,SSD,"Conflict/ Violence,Floods,Political/economic crisis,International Displacement",9.5,5.0,2026-07-01
+Complex crisis in South Sudan,SSD001,South Sudan,SSD,"Conflict/ Violence,Floods,Political/economic crisis,International Displacement",9.5,5.0,2026-09-01
+Complex crisis in South Sudan,SSD001,South Sudan,SSD,"Conflict/ Violence,Floods,Political/economic crisis,International Displacement",9.5,5.0,2026-10-01
+Displacement from Sudan to South Sudan,SSD004,South Sudan,SSD,International Displacement,7.4,4.0,2026-02-01
+Displacement from Sudan to South Sudan,SSD004,South Sudan,SSD,International Displacement,7.4,4.0,2026-03-01
+Displacement from Sudan to South Sudan,SSD004,South Sudan,SSD,International Displacement,7.4,4.0,2026-04-01
+Displacement from Sudan to South Sudan,SSD004,South Sudan,SSD,International Displacement,7.5,4.0,2026-05-01
+Displacement from Sudan to South Sudan,SSD004,South Sudan,SSD,International Displacement,7.6,4.0,2026-06-01
+Displacement from Sudan to South Sudan,SSD004,South Sudan,SSD,International Displacement,7.6,4.0,2026-07-01
+Displacement from Sudan to South Sudan,SSD004,South Sudan,SSD,International Displacement,7.6,4.0,2026-09-01
+Displacement from Sudan to South Sudan,SSD004,South Sudan,SSD,International Displacement,7.6,4.0,2026-10-01
+Drought in Eswatini,SWZ001,Eswatini,SWZ,Drought/drier conditions,4.9,3.0,2026-02-01
+Drought in Eswatini,SWZ001,Eswatini,SWZ,Drought/drier conditions,4.9,3.0,2026-03-01
+Drought in Eswatini,SWZ001,Eswatini,SWZ,Drought/drier conditions,5.2,3.0,2026-09-01
+Drought in Eswatini,SWZ001,Eswatini,SWZ,Drought/drier conditions,5.5,3.0,2026-10-01
+Complex crisis in Syria,SYR003,Syria,SYR,"Conflict/ Violence,Political/economic crisis,Drought/drier conditions",8.9,5.0,2026-02-01
+Complex crisis in Syria,SYR003,Syria,SYR,"Conflict/ Violence,Political/economic crisis,Drought/drier conditions",8.9,5.0,2026-03-01
+Complex crisis in Syria,SYR003,Syria,SYR,"Conflict/ Violence,Political/economic crisis,Drought/drier conditions",8.9,5.0,2026-04-01
+Complex crisis in Syria,SYR003,Syria,SYR,"Conflict/ Violence,Political/economic crisis,Drought/drier conditions",9.0,5.0,2026-05-01
+Complex crisis in Syria,SYR003,Syria,SYR,"Conflict/ Violence,Political/economic crisis,Drought/drier conditions",9.0,5.0,2026-06-01
+Complex crisis in Syria,SYR003,Syria,SYR,"Conflict/ Violence,Political/economic crisis,Drought/drier conditions",8.9,5.0,2026-07-01
+Complex crisis in Syria,SYR003,Syria,SYR,"Conflict/ Violence,Political/economic crisis,Drought/drier conditions",8.9,5.0,2026-09-01
+Complex crisis in Syria,SYR003,Syria,SYR,"Conflict/ Violence,Political/economic crisis,Drought/drier conditions",8.9,5.0,2026-10-01
+Complex crisis in Chad,TCD001,Chad,TCD,"Conflict/ Violence,Floods",8.2,5.0,2026-02-01
+Complex crisis in Chad,TCD001,Chad,TCD,"Conflict/ Violence,Floods",8.2,5.0,2026-03-01
+Complex crisis in Chad,TCD001,Chad,TCD,"Conflict/ Violence,Floods",8.3,5.0,2026-04-01
+Complex crisis in Chad,TCD001,Chad,TCD,"Conflict/ Violence,Floods",8.4,5.0,2026-05-01
+Complex crisis in Chad,TCD001,Chad,TCD,"Conflict/ Violence,Floods",8.3,5.0,2026-06-01
+Complex crisis in Chad,TCD001,Chad,TCD,"Conflict/ Violence,Floods",8.4,5.0,2026-07-01
+Complex crisis in Chad,TCD001,Chad,TCD,"Conflict/ Violence,Floods",8.4,5.0,2026-09-01
+Complex crisis in Chad,TCD001,Chad,TCD,"Conflict/ Violence,Floods",8.4,5.0,2026-10-01
+Conflict in Lac province,TCD003,Chad,TCD,Conflict/ Violence,6.6,4.0,2026-02-01
+Conflict in Lac province,TCD003,Chad,TCD,Conflict/ Violence,6.6,4.0,2026-03-01
+Conflict in Lac province,TCD003,Chad,TCD,Conflict/ Violence,6.6,4.0,2026-04-01
+Conflict in Lac province,TCD003,Chad,TCD,Conflict/ Violence,6.7,4.0,2026-05-01
+Displacement from CAR to Chad,TCD004,Chad,TCD,International Displacement,4.6,3.0,2026-02-01
+Displacement from CAR to Chad,TCD004,Chad,TCD,International Displacement,4.6,3.0,2026-03-01
+Displacement from CAR to Chad,TCD004,Chad,TCD,International Displacement,4.7,3.0,2026-04-01
+Displacement from CAR to Chad,TCD004,Chad,TCD,International Displacement,4.8,3.0,2026-05-01
+Displacement from Sudan to Chad,TCD005,Chad,TCD,International Displacement,6.0,3.0,2026-02-01
+Displacement from Sudan to Chad,TCD005,Chad,TCD,International Displacement,6.0,3.0,2026-03-01
+Displacement from Sudan to Chad,TCD005,Chad,TCD,International Displacement,6.8,4.0,2026-04-01
+Displacement from Sudan to Chad,TCD005,Chad,TCD,International Displacement,6.9,4.0,2026-05-01
+Displacement from Sudan to Chad,TCD005,Chad,TCD,International Displacement,7.0,4.0,2026-06-01
+Displacement from Sudan to Chad,TCD005,Chad,TCD,International Displacement,7.1,4.0,2026-07-01
+Displacement from Sudan to Chad,TCD005,Chad,TCD,International Displacement,7.1,4.0,2026-09-01
+Displacement from Sudan to Chad,TCD005,Chad,TCD,International Displacement,7.1,4.0,2026-10-01
+Conflict in Savanes region,TGO002,Togo,TGO,Conflict/ Violence,4.3,3.0,2026-02-01
+Conflict in Savanes region,TGO002,Togo,TGO,Conflict/ Violence,4.3,3.0,2026-03-01
+Conflict in Savanes region,TGO002,Togo,TGO,Conflict/ Violence,4.2,3.0,2026-04-01
+Conflict in Savanes region,TGO002,Togo,TGO,Conflict/ Violence,4.2,3.0,2026-05-01
+Conflict in Savanes region,TGO002,Togo,TGO,Conflict/ Violence,4.5,3.0,2026-06-01
+Conflict in Savanes region,TGO002,Togo,TGO,Conflict/ Violence,4.6,3.0,2026-07-01
+Conflict in Savanes region,TGO002,Togo,TGO,Conflict/ Violence,4.6,3.0,2026-09-01
+Conflict in Savanes region,TGO002,Togo,TGO,Conflict/ Violence,4.6,3.0,2026-10-01
+Displacement from Myanmar to Thailand,THA003,Thailand,THA,International Displacement,4.2,3.0,2026-02-01
+Displacement from Myanmar to Thailand,THA003,Thailand,THA,International Displacement,4.2,3.0,2026-03-01
+Displacement from Myanmar to Thailand,THA003,Thailand,THA,International Displacement,4.2,3.0,2026-04-01
+Displacement from Myanmar to Thailand,THA003,Thailand,THA,International Displacement,4.2,3.0,2026-05-01
+Displacement from Myanmar to Thailand,THA003,Thailand,THA,International Displacement,4.3,3.0,2026-06-01
+Displacement from Myanmar to Thailand,THA003,Thailand,THA,International Displacement,4.4,3.0,2026-07-01
+Displacement from Myanmar to Thailand,THA003,Thailand,THA,International Displacement,4.4,3.0,2026-09-01
+Displacement from Myanmar to Thailand,THA003,Thailand,THA,International Displacement,4.5,3.0,2026-10-01
+Monsoon Floods in Thailand,THA004,Thailand,THA,Floods,5.8,3.0,2026-10-01
+Conflict in Thailand,THA006,Thailand,THA,Conflict/ Violence,5.2,3.0,2026-02-01
+Conflict in Thailand,THA006,Thailand,THA,Conflict/ Violence,5.2,3.0,2026-03-01
+Conflict in Thailand,THA006,Thailand,THA,Conflict/ Violence,5.2,3.0,2026-04-01
+Displacement from Venezuela to Trinidad and Tobago,TTO002,Trinidad and Tobago,TTO,International Displacement,3.0,2.0,2026-02-01
+Displacement from Venezuela to Trinidad and Tobago,TTO002,Trinidad and Tobago,TTO,International Displacement,3.0,2.0,2026-03-01
+Displacement from Venezuela to Trinidad and Tobago,TTO002,Trinidad and Tobago,TTO,International Displacement,3.0,2.0,2026-04-01
+Displacement from Venezuela to Trinidad and Tobago,TTO002,Trinidad and Tobago,TTO,International Displacement,3.0,2.0,2026-05-01
+Displacement from Venezuela to Trinidad and Tobago,TTO002,Trinidad and Tobago,TTO,International Displacement,3.0,2.0,2026-06-01
+Displacement from Venezuela to Trinidad and Tobago,TTO002,Trinidad and Tobago,TTO,International Displacement,3.0,2.0,2026-07-01
+Displacement from Venezuela to Trinidad and Tobago,TTO002,Trinidad and Tobago,TTO,International Displacement,3.4,2.0,2026-09-01
+Displacement from Venezuela to Trinidad and Tobago,TTO002,Trinidad and Tobago,TTO,International Displacement,3.4,2.0,2026-10-01
+International displacement to Tunisia,TUN002,Tunisia,TUN,International Displacement,3.6,2.0,2026-02-01
+International displacement to Tunisia,TUN002,Tunisia,TUN,International Displacement,3.7,2.0,2026-03-01
+International displacement to Tunisia,TUN002,Tunisia,TUN,International Displacement,4.0,2.0,2026-04-01
+International displacement to Tunisia,TUN002,Tunisia,TUN,International Displacement,4.0,2.0,2026-05-01
+International displacement to Tunisia,TUN002,Tunisia,TUN,International Displacement,4.1,3.0,2026-06-01
+International displacement to Tunisia,TUN002,Tunisia,TUN,International Displacement,4.1,3.0,2026-07-01
+International displacement to Tunisia,TUN002,Tunisia,TUN,International Displacement,4.0,2.0,2026-09-01
+International displacement to Tunisia,TUN002,Tunisia,TUN,International Displacement,3.9,2.0,2026-10-01
+Displacement from Syria to Türkiye,TUR002,Türkiye,TUR,International Displacement,6.7,4.0,2026-02-01
+Displacement from Syria to Türkiye,TUR002,Türkiye,TUR,International Displacement,6.7,4.0,2026-03-01
+Displacement from Syria to Türkiye,TUR002,Türkiye,TUR,International Displacement,6.7,4.0,2026-04-01
+Displacement from Syria to Türkiye,TUR002,Türkiye,TUR,International Displacement,6.8,4.0,2026-05-01
+Displacement from Syria to Türkiye,TUR002,Türkiye,TUR,International Displacement,6.8,4.0,2026-06-01
+Displacement from Syria to Türkiye,TUR002,Turkey,TUR,International Displacement,6.8,4.0,2026-07-01
+Displacement from Syria to Türkiye,TUR002,Turkey,TUR,International Displacement,6.8,4.0,2026-09-01
+Displacement from Syria to Türkiye,TUR002,Turkey,TUR,International Displacement,6.8,4.0,2026-10-01
+International Displacement to Türkiye,TUR003,Türkiye,TUR,International Displacement,5.7,3.0,2026-02-01
+International Displacement to Türkiye,TUR003,Türkiye,TUR,International Displacement,5.7,3.0,2026-03-01
+International Displacement to Türkiye,TUR003,Türkiye,TUR,International Displacement,5.6,3.0,2026-04-01
+International Displacement to Türkiye,TUR003,Türkiye,TUR,International Displacement,5.7,3.0,2026-05-01
+International Displacement to Türkiye,TUR003,Türkiye,TUR,International Displacement,5.8,3.0,2026-06-01
+International Displacement to Türkiye,TUR003,Turkey,TUR,International Displacement,5.7,3.0,2026-07-01
+International Displacement to Türkiye,TUR003,Turkey,TUR,International Displacement,5.7,3.0,2026-09-01
+International Displacement to Türkiye,TUR003,Turkey,TUR,International Displacement,5.7,3.0,2026-10-01
+International Displacement to Tanzania,TZA002,Tanzania,TZA,International Displacement,4.4,3.0,2026-02-01
+International Displacement to Tanzania,TZA002,Tanzania,TZA,International Displacement,4.9,3.0,2026-03-01
+International Displacement to Tanzania,TZA002,Tanzania,TZA,International Displacement,4.7,3.0,2026-04-01
+International Displacement to Tanzania,TZA002,Tanzania,TZA,International Displacement,4.7,3.0,2026-05-01
+International Displacement to Tanzania,TZA002,Tanzania,TZA,International Displacement,4.8,3.0,2026-06-01
+International Displacement to Tanzania,TZA002,Tanzania,TZA,International Displacement,4.7,3.0,2026-07-01
+International Displacement to Tanzania,TZA002,Tanzania,TZA,International Displacement,4.7,3.0,2026-09-01
+International Displacement to Tanzania,TZA002,Tanzania,TZA,International Displacement,4.8,3.0,2026-10-01
+Drought and floods in Tanzania,TZA003,Tanzania,TZA,"Drought/drier conditions,Floods",4.9,3.0,2026-02-01
+Drought and floods in Tanzania,TZA003,Tanzania,TZA,"Drought/drier conditions,Floods",4.9,3.0,2026-03-01
+Drought and floods in Tanzania,TZA003,Tanzania,TZA,"Drought/drier conditions,Floods",5.5,3.0,2026-04-01
+Drought and floods in Tanzania,TZA003,Tanzania,TZA,"Drought/drier conditions,Floods",5.4,3.0,2026-05-01
+Drought and floods in Tanzania,TZA003,Tanzania,TZA,"Drought/drier conditions,Floods",5.1,3.0,2026-06-01
+Drought and floods in Tanzania,TZA003,Tanzania,TZA,"Drought/drier conditions,Floods",5.1,3.0,2026-07-01
+Drought and floods in Tanzania,TZA003,Tanzania,TZA,"Drought/drier conditions,Floods",5.1,3.0,2026-09-01
+Drought and floods in Tanzania,TZA003,Tanzania,TZA,"Drought/drier conditions,Floods",5.1,3.0,2026-10-01
+International Displacement to Uganda,UGA005,Uganda,UGA,International Displacement,5.8,3.0,2026-02-01
+International Displacement to Uganda,UGA005,Uganda,UGA,International Displacement,5.9,3.0,2026-03-01
+International Displacement to Uganda,UGA005,Uganda,UGA,International Displacement,5.9,3.0,2026-04-01
+International Displacement to Uganda,UGA005,Uganda,UGA,International Displacement,5.9,3.0,2026-05-01
+International Displacement to Uganda,UGA005,Uganda,UGA,International Displacement,6.0,3.0,2026-06-01
+International Displacement to Uganda,UGA005,Uganda,UGA,International Displacement,6.1,4.0,2026-07-01
+International Displacement to Uganda,UGA005,Uganda,UGA,International Displacement,6.2,4.0,2026-09-01
+International Displacement to Uganda,UGA005,Uganda,UGA,International Displacement,6.1,4.0,2026-10-01
+Food Security Crisis in Uganda ,UGA007,Uganda,UGA,Drought/drier conditions,6.4,4.0,2026-09-01
+Food Security Crisis in Uganda ,UGA007,Uganda,UGA,Drought/drier conditions,6.4,4.0,2026-10-01
+Conflict in Ukraine,UKR002,Ukraine,UKR,Conflict/ Violence,9.2,5.0,2026-02-01
+Conflict in Ukraine,UKR002,Ukraine,UKR,Conflict/ Violence,9.2,5.0,2026-03-01
+Conflict in Ukraine,UKR002,Ukraine,UKR,Conflict/ Violence,9.2,5.0,2026-04-01
+Conflict in Ukraine,UKR002,Ukraine,UKR,Conflict/ Violence,9.2,5.0,2026-05-01
+Conflict in Ukraine,UKR002,Ukraine,UKR,Conflict/ Violence,9.1,5.0,2026-06-01
+Conflict in Ukraine,UKR002,Ukraine,UKR,Conflict/ Violence,9.1,5.0,2026-07-01
+Conflict in Ukraine,UKR002,Ukraine,UKR,Conflict/ Violence,9.1,5.0,2026-09-01
+Conflict in Ukraine,UKR002,Ukraine,UKR,Conflict/ Violence,9.1,5.0,2026-10-01
+Political and Economic crisis in Venezuela,VEN001,Venezuela,VEN,"Political/economic crisis,Conflict/ Violence",7.8,4.0,2026-02-01
+Political and Economic crisis in Venezuela,VEN001,Venezuela,VEN,"Political/economic crisis,Conflict/ Violence",7.5,4.0,2026-03-01
+Political and Economic crisis in Venezuela,VEN001,Venezuela,VEN,"Political/economic crisis,Conflict/ Violence",7.5,4.0,2026-04-01
+Political and Economic crisis in Venezuela,VEN001,Venezuela,VEN,"Political/economic crisis,Conflict/ Violence",7.6,4.0,2026-05-01
+Political and Economic crisis in Venezuela,VEN001,Venezuela,VEN,"Political/economic crisis,Conflict/ Violence",7.8,4.0,2026-06-01
+Political and Economic crisis in Venezuela,VEN001,Venezuela,VEN,"Political/economic crisis,Conflict/ Violence",8.2,5.0,2026-07-01
+Political and Economic crisis in Venezuela,VEN001,Venezuela,VEN,"Political/economic crisis,Conflict/ Violence",8.2,5.0,2026-09-01
+Political and Economic crisis in Venezuela,VEN001,Venezuela,VEN,"Political/economic crisis,Conflict/ Violence",8.2,5.0,2026-10-01
+2026 Earthquake in Venezuela,VEN002,Venezuela,VEN,Earthquake,6.8,4.0,2026-07-01
+2026 Earthquake in Venezuela,VEN002,Venezuela,VEN,Earthquake,6.8,4.0,2026-09-01
+2026 Earthquake in Venezuela,VEN002,Venezuela,VEN,Earthquake,6.8,4.0,2026-10-01
+Multiple Crises in Venezuela,VEN003,Venezuela,VEN,"Earthquake,Political/economic crisis,Conflict/ Violence",8.5,5.0,2026-07-01
+Complex crisis in Yemen,YEM001,Yemen,YEM,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis",9.1,5.0,2026-02-01
+Complex crisis in Yemen,YEM001,Yemen,YEM,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis",9.2,5.0,2026-03-01
+Complex crisis in Yemen,YEM001,Yemen,YEM,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis,Floods",9.2,5.0,2026-04-01
+Complex crisis in Yemen,YEM001,Yemen,YEM,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis,Floods",9.2,5.0,2026-05-01
+Complex crisis in Yemen,YEM001,Yemen,YEM,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis,Floods",9.2,5.0,2026-06-01
+Complex crisis in Yemen,YEM001,Yemen,YEM,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis,Floods",9.2,5.0,2026-07-01
+Complex crisis in Yemen,YEM001,Yemen,YEM,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis,Floods",9.3,5.0,2026-09-01
+Complex crisis in Yemen,YEM001,Yemen,YEM,"Conflict/ Violence,Drought/drier conditions,Political/economic crisis,Floods",9.4,5.0,2026-10-01
+International Displacement to Yemen,YEM002,Yemen,YEM,International Displacement,5.9,3.0,2026-02-01
+International Displacement to Yemen,YEM002,Yemen,YEM,International Displacement,5.9,3.0,2026-03-01
+International Displacement to Yemen,YEM002,Yemen,YEM,International Displacement,5.9,3.0,2026-04-01
+International Displacement to Yemen,YEM002,Yemen,YEM,International Displacement,6.6,4.0,2026-05-01
+International Displacement to Yemen,YEM002,Yemen,YEM,International Displacement,6.6,4.0,2026-06-01
+International Displacement to Yemen,YEM002,Yemen,YEM,International Displacement,6.6,4.0,2026-09-01
+International Displacement to Yemen,YEM002,Yemen,YEM,International Displacement,6.6,4.0,2026-10-01
+2026 Floods in Yemen,YEM004,Yemen,YEM,Floods,3.9,2.0,2026-04-01
+2026 Floods in Yemen,YEM004,Yemen,YEM,Floods,4.4,3.0,2026-05-01
+Drought in Zambia,ZMB002,Zambia,ZMB,Drought/drier conditions,6.4,4.0,2026-02-01
+Drought in Zambia,ZMB002,Zambia,ZMB,Drought/drier conditions,6.4,4.0,2026-03-01
+Drought in Zambia,ZMB002,Zambia,ZMB,Drought/drier conditions,6.2,4.0,2026-09-01
+Drought in Zambia,ZMB002,Zambia,ZMB,Drought/drier conditions,6.5,4.0,2026-10-01
+Drought and political economic crisis in Zimbabwe,ZWE001,Zimbabwe,ZWE,"Drought/drier conditions,Political/economic crisis",7.1,4.0,2026-02-01
+Drought and political economic crisis in Zimbabwe,ZWE001,Zimbabwe,ZWE,"Drought/drier conditions,Political/economic crisis",7.1,4.0,2026-03-01
