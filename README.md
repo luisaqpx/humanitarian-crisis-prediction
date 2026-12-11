@@ -122,3 +122,13 @@ Multi-month evaluation results are saved in results/multi_month/ and include:
 -model_comparison.png
 -model_selection.png
 -learning_curve.png
+
+### Final Report Visualizations
+
+To generate the final report visualizations, run:
+
+```bash
+python src/plot_final_results.py
+```
+
+The final figures are saved in `results/final_figures/`.
